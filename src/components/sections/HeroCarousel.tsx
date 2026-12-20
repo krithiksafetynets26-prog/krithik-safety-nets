@@ -188,7 +188,7 @@ export default function HeroCarousel() {
                 src={slide.image}
                 alt={slide.alt}
                 fill
-                quality={50}
+                quality={60}
                 preload={idx === 1}
                 fetchPriority={idx === 1 ? "high" : "auto"}
                 loading={idx === 1 ? "eager" : "lazy"}
@@ -197,7 +197,7 @@ export default function HeroCarousel() {
               />
             )}
             <div
-              className="absolute inset-0 bg-gradient-to-r from-[#161B22]/92 via-[#161B22]/78 to-[#161B22]/65"
+              className="absolute inset-0 bg-gradient-to-r from-[#161B22]/75 via-[#161B22]/35 to-transparent"
               aria-hidden="true"
             />
           </div>
@@ -235,16 +235,16 @@ export default function HeroCarousel() {
           </div>
 
           {activeSlideIndex === 0 ? (
-            <h1 className="text-3xl sm:text-5xl lg:text-5xl font-extrabold text-[#FFFFFF] tracking-tight leading-[1.12]">
+            <h1 className="text-3xl sm:text-5xl lg:text-5xl font-extrabold text-[#FFFFFF] tracking-tight leading-[1.12] drop-shadow-sm">
               {currentSlide.title}
             </h1>
           ) : (
-            <h2 className="text-3xl sm:text-5xl lg:text-5xl font-extrabold text-[#FFFFFF] tracking-tight leading-[1.12]">
+            <h2 className="text-3xl sm:text-5xl lg:text-5xl font-extrabold text-[#FFFFFF] tracking-tight leading-[1.12] drop-shadow-sm">
               {currentSlide.title}
             </h2>
           )}
 
-          <p className="text-sm sm:text-lg text-[#E5E7EB] leading-relaxed max-w-2xl font-medium">
+          <p className="text-sm sm:text-lg text-[#FFFFFF] leading-relaxed max-w-2xl font-medium drop-shadow-sm">
             {currentSlide.subtitle}
           </p>
 
@@ -272,7 +272,7 @@ export default function HeroCarousel() {
 
             <a
               href="#contact"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border-2 border-[#FFFFFF]/80 text-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-[#161B22] font-bold text-sm transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-[#161B22]/85 hover:bg-[#FFFFFF] border-2 border-[#FFFFFF] text-[#FFFFFF] hover:text-[#161B22] font-bold text-sm shadow-lg transition-colors"
             >
               <span>Book Site Visit</span>
               <ArrowRight className="w-4 h-4 shrink-0" />
@@ -281,7 +281,7 @@ export default function HeroCarousel() {
 
           {/* Confirmed coverage quick pills */}
           <div className="flex flex-wrap items-center gap-2 pt-2 text-xs">
-            <span className="text-[#E5E7EB] font-semibold mr-1">
+            <span className="px-2.5 py-1 rounded-full bg-[#161B22]/80 text-[#FFFFFF] font-semibold mr-1">
               Head Office &amp; AP Service Areas:
             </span>
             {featuredCityLinks.map((area) => (

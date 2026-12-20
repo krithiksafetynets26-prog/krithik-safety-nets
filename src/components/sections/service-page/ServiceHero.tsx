@@ -20,19 +20,19 @@ interface HeroProps {
 export function ServiceHero({ name, categoryName, title, subtitle, summary, image, alt }: HeroProps) {
   return (
     <section className="relative bg-[#161B22] text-[#FFFFFF] overflow-hidden py-16 lg:py-24">
-      <div className="absolute inset-0 z-0 opacity-35">
+      <div className="absolute inset-0 z-0 opacity-85">
         <Image
           src={image}
           alt={alt}
           width={1200}
           height={800}
-          quality={50}
+          quality={60}
           preload
           fetchPriority="high"
           sizes="(max-width: 768px) 180px, 1200px"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#161B22] via-[#161B22]/85 to-[#161B22]/45 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#161B22]/80 via-[#161B22]/40 to-transparent pointer-events-none" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -79,7 +79,7 @@ export function ServiceHero({ name, categoryName, title, subtitle, summary, imag
 
             <Link
               href="#contact"
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#FFFFFF]/10 hover:bg-[#FFFFFF]/20 text-[#FFFFFF] font-bold px-6 py-3.5 rounded-full transition-colors border border-[#FFFFFF]/30 text-sm"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#161B22]/85 hover:bg-[#FFFFFF] text-[#FFFFFF] hover:text-[#161B22] font-bold px-6 py-3.5 rounded-full transition-colors border-2 border-[#FFFFFF]/80 text-sm"
             >
               <span>Book Site Visit</span>
               <ArrowRight className="w-4 h-4" />
