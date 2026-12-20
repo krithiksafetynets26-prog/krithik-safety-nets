@@ -32,7 +32,7 @@ export function generateOrganizationSchema() {
     "@id": `${SITE_URL}/#krithik-organization`,
     name: siteConfig.name,
     ...(SITE_URL ? { url: SITE_URL } : {}),
-    logo: buildAbsoluteUrl("/images/logo/krithik-logo-PLACEHOLDER.svg"),
+    logo: buildAbsoluteUrl("/images/logo/krithin-safety-nets-logo.webp"),
     image: buildAbsoluteUrl("/images/krithik-og-image.webp"),
     contactPoint: {
       "@type": "ContactPoint",
@@ -68,7 +68,7 @@ export function generateLocalBusinessSchema(areaName?: string) {
       : {}),
     telephone: siteConfig.phoneDisplay,
     email: siteConfig.email,
-    logo: buildAbsoluteUrl("/images/logo/krithik-logo-PLACEHOLDER.svg"),
+    logo: buildAbsoluteUrl("/images/logo/krithin-safety-nets-logo.webp"),
     image: buildAbsoluteUrl("/images/krithik-og-image.webp"),
     address: buildPostalAddress(`${siteConfig.locality}, ${siteConfig.city}`),
     ...(siteConfig.hours
@@ -162,7 +162,7 @@ export function generateServiceSchema(
       name: siteConfig.name,
       telephone: siteConfig.phoneDisplay,
       email: siteConfig.email,
-      logo: buildAbsoluteUrl("/images/logo/krithik-logo-PLACEHOLDER.svg"),
+      logo: buildAbsoluteUrl("/images/logo/krithin-safety-nets-logo.webp"),
       image: buildAbsoluteUrl("/images/krithik-og-image.webp"),
       address: buildPostalAddress(areaName || `${siteConfig.locality}, ${siteConfig.city}`),
     },
@@ -207,6 +207,10 @@ export function generateArticleSchema(
     publisher: {
       "@type": "Organization",
       name: siteConfig.name,
+      logo: {
+        "@type": "ImageObject",
+        url: buildAbsoluteUrl("/images/logo/krithin-safety-nets-logo.webp"),
+      },
     },
   };
 }

@@ -29,7 +29,7 @@ Items below reflect confirmed details vs. remaining `[CONFIRM WITH CLIENT]` / `[
 
 ## 4. Brand Assets, Photography & Infrastructure
 
-- **Original Logo & Icons**: Replace `public/images/logo/krithik-logo-PLACEHOLDER.svg` and the temporary `K` monogram icons (`public/favicon*`, `public/icon*`, `public/apple-touch-icon.png`) with final client brand artwork (see `docs/IMAGES-TO-REPLACE.md`).
+- **Original Logo & Icons**: Official brand logo `public/images/logo/krithin-safety-nets-logo.webp` (`2172x724`, 3:1 WebP) is active in Navbar, Footer, and JSON-LD schema. Temporary `K` monogram favicons/app icons (`public/favicon*`, `public/icon*`, `public/apple-touch-icon.png`) can be refreshed anytime if desired.
 - **Site Photography & OG Banner**: The `19` owner `krithik-ap-*.webp` images (`1200x800` WebP, EXIF stripped) are active in `public/images/` per `docs/IMAGES-TO-REPLACE.md`; replace `public/images/krithik-og-image.webp` if branded social banner artwork is updated later. Keep `hasVerifiedProjects: false` unless curated project galleries are added.
 - **Tracking & Verification Env Vars**: Obtain client IDs and configure `NEXT_PUBLIC_GA4_ID`, `NEXT_PUBLIC_ADS_ID`, and `NEXT_PUBLIC_GSC_VERIFICATION` in deployment environment variables (`.env.local` for local testing).
 - **Live Lead Email Delivery**: Set up `RESEND_API_KEY` and `LEAD_FROM_EMAIL` (with SPF/DKIM/DMARC records on `krithiksafetynets.in`) pointing to `krithiksafetynets26@gmail.com`. Currently `/api/lead` intentionally returns HTTP `503` without credentials.

@@ -135,7 +135,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
             <div className="flex items-center shrink-0">
-              <Logo />
+              <Logo priority />
             </div>
 
             <nav className="hidden xl:flex items-center gap-7" aria-label="Main Navigation">

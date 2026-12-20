@@ -8,7 +8,7 @@ All photography has been sourced from real site photos (zero AI-generated render
 
 | File Path | Where Used | Dimensions / Format | Replacement Notes |
 | :--- | :--- | :--- | :--- |
-| `public/images/logo/krithik-logo-PLACEHOLDER.svg` | Navbar (`src/components/ui/Logo.tsx`), Footer (`src/components/ui/Logo.tsx`), JSON-LD `logo` | Vector SVG (`260x52`, 5:1) | Replace in-place with final Krithik vector logo SVG (`#161B22` wordmark + `#8BC34A` mark). |
+| `public/images/logo/krithin-safety-nets-logo.webp` | Navbar (`src/components/ui/Logo.tsx`), Footer (`src/components/ui/Logo.tsx`), JSON-LD `logo` | WebP (`2172x724`, 3:1, `hasAlpha: false`) | Official brand logo active. |
 | `public/images/krithik-og-image.webp` | Social Open Graph & Twitter preview cards, JSON-LD `image` | `1200x630` WebP (1.91:1) | Replace in-place if updated branded OG card artwork is desired. |
 
 ---
