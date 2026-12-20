@@ -1,0 +1,109 @@
+{
+  "description": "Forbidden inherited strings, identifiers, palette hex codes, fonts, and unverified claim terms from pigeon-guard-solutions to scan against in krithik-safetynets.",
+  "brandNames": [
+    "Pigeon Guard",
+    "Pigeon Guard Solutions",
+    "pigeonguard",
+    "pigeon_guard",
+    "pigeon-guard",
+    "PIGEONGUARD",
+    "JSA",
+    "Aegis",
+    "aegis",
+    "Shyam",
+    "Shayam",
+    "shyam",
+    "RK Reddy",
+    "rk-reddy",
+    "rkreddy",
+    "msn"
+  ],
+  "phones": [
+    "+91 93912 03122",
+    "+919391203122",
+    "919391203122",
+    "93912 03122",
+    "9391203122",
+    "93912",
+    "+91 81435 13322",
+    "+918143513322",
+    "918143513322",
+    "81435 13322",
+    "8143513322",
+    "81435 13322"
+  ],
+  "emails": [
+    "info.pigeonguardsolutions@gmail.com"
+  ],
+  "domains": [
+    "pigeonguardsolutions.com",
+    "www.pigeonguardsolutions.com",
+    "https://pigeonguardsolutions.com",
+    "https://www.pigeonguardsolutions.com"
+  ],
+  "trackingAndVerification": [
+    "AW-18448257275",
+    "G-PIGEONGUARD",
+    "sxBWfisev7KdCvC-tTgSvXcK8pizCa5U-tnWHB-SUhE",
+    "google07031acdda4a6a7f.html",
+    "google07031acdda4a6a7f"
+  ],
+  "hexPalette": [
+    "#0B2545",
+    "#4FC3F7",
+    "#07182C",
+    "#133E6F",
+    "#38b6ef",
+    "#081c35",
+    "#051325",
+    "#194a7a",
+    "#f0f7ff",
+    "#e0effe",
+    "#bae0fd",
+    "#7cc8fb",
+    "#F8FAFC",
+    "#E2E8F0"
+  ],
+  "fonts": [
+    "Inter",
+    "Geist",
+    "Geist_Mono",
+    "--font-inter",
+    "--font-geist-sans",
+    "--font-geist-mono"
+  ],
+  "unverifiedClaims": [
+    "Safely",
+    "safely",
+    "certified",
+    "Certified",
+    "verified",
+    "Verified",
+    "10-Year",
+    "10 Year",
+    "10 Years",
+    "20%",
+    "ISO",
+    "No.1",
+    "No. 1",
+    "authorised",
+    "authorized",
+    "warranty",
+    "Warranty",
+    "4.9",
+    "5.0",
+    "5,000+",
+    "4,800+",
+    "12+ Years",
+    "500+"
+  ],
+  "nonApLeftovers": [
+    "Koramangala",
+    "Indiranagar",
+    "Whitefield",
+    "HSR Layout",
+    "Electronic City",
+    "Hyderabad",
+    "hyderabad"
+  ]
+}

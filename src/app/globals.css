@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #161B22;
+  --color-ink-soft: #1F2933;
+  --color-muted: #4B5563;
+  --color-lime: #8BC34A;
+  --color-lime-hover: #7CB342;
+  --color-lime-tint: #F1F8E9;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #FAFAFA;
+  --color-border-clean: #E5E7EB;
+  --color-whatsapp: #25D366;
+
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #1F2933;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), ui-sans-serif, system-ui, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAFAFA;
+}
+::-webkit-scrollbar-thumb {
+  background: #161B22;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8BC34A;
+}
+
+/* Krithik Button & Card Utilities */
+.btn-lime {
+  background: #8BC34A;
+  color: #161B22;
+  font-weight: 800;
+  border-radius: 9999px;
+  transition: background-color 200ms ease, transform 200ms ease;
+}
+.btn-lime:hover {
+  background: #7CB342;
+  color: #161B22;
+  transform: translateY(-1px);
+}
+
+.btn-ink {
+  background: #161B22;
+  color: #FFFFFF;
+  font-weight: 700;
+  border-radius: 9999px;
+  transition: background-color 200ms ease, transform 200ms ease;
+}
+.btn-ink:hover {
+  background: #1F2933;
+  color: #8BC34A;
+  transform: translateY(-1px);
+}
+
+.btn-outline-ink {
+  background: transparent;
+  border: 2px solid #161B22;
+  color: #161B22;
+  font-weight: 700;
+  border-radius: 9999px;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+.btn-outline-ink:hover {
+  background: #161B22;
+  color: #FFFFFF;
+}
+
+.card-krithik {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 20px;
+  box-shadow: 0 8px 28px rgba(22, 27, 34, 0.04);
+  transition: transform 250ms ease, border-color 250ms ease, box-shadow 250ms ease;
+}
+.card-krithik:hover {
+  transform: translateY(-3px);
+  border-color: #8BC34A;
+  box-shadow: 0 16px 36px rgba(22, 27, 34, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
