@@ -26,9 +26,10 @@ export function ServiceHero({ name, categoryName, title, subtitle, summary, imag
           alt={alt}
           width={1200}
           height={800}
+          quality={50}
           preload
           fetchPriority="high"
-          sizes="100vw"
+          sizes="(max-width: 768px) 180px, 1200px"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#161B22] via-[#161B22]/85 to-[#161B22]/45 pointer-events-none" />

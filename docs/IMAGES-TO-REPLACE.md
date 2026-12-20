@@ -17,10 +17,14 @@ All owner photos have been cropped to landscape `1200x800` WebP (with EXIF metad
 
 | File Path | Where Used | Dimensions | Notes |
 | :--- | :--- | :--- | :--- |
-| `public/images/hero/krithik-ap-hero-balcony-net.webp` | Homepage `SplitHero` (LCP image) & Pigeon Net detail collage | `1200x800` WebP | Owner balcony safety net photo optimized under ~120 KB for mobile LCP. |
-| `public/images/materials/krithik-ap-hdpe-netting.webp` | Homepage `HardwareStandards` & Service detail collages | `1200x800` WebP | UV-stabilized HDPE safety netting photo. |
-| `public/images/materials/krithik-ap-ss316-cable.webp` | Homepage `HardwareStandards` & Invisible Grill collages | `1200x800` WebP | SS316 invisible grill cable span photo. |
-| `public/images/materials/krithik-ap-aluminium-track.webp` | Homepage `HardwareStandards` & Balcony Grill collage | `1200x800` WebP | Invisible grill aluminium mounting channel photo. |
+| `public/images/hero/krithik-ap-hero-balcony-net.webp` | Homepage `HeroCarousel` Slide 1 (LCP image) & Pigeon Net detail collage | `1200x800` WebP | Balcony safety net photo optimized under ~110 KB for mobile LCP. |
+| `public/images/hero/krithik-ap-hero-invisible-grill.webp` | Homepage `HeroCarousel` Slide 2 | `1200x800` WebP | Balcony invisible grill carousel photo. |
+| `public/images/hero/krithik-ap-hero-children-net.webp` | Homepage `HeroCarousel` Slide 3 | `1200x800` WebP | Children safety net carousel photo. |
+| `public/images/hero/krithik-ap-hero-pigeon-net.webp` | Homepage `HeroCarousel` Slide 4 | `1200x800` WebP | Pigeon safety net carousel photo. |
+| `public/images/hero/krithik-ap-hero-window-grill.webp` | Homepage `HeroCarousel` Slide 5 | `1200x800` WebP | Window invisible grill carousel photo. |
+| `public/images/materials/krithik-ap-hdpe-netting.webp` | Homepage `Materials` & Service detail collages | `1200x800` WebP | UV-stabilized HDPE safety netting photo. |
+| `public/images/materials/krithik-ap-ss316-cable.webp` | Homepage `Materials` & Invisible Grill collages | `1200x800` WebP | SS316 invisible grill cable span photo. |
+| `public/images/materials/krithik-ap-aluminium-track.webp` | Homepage `Materials` & Balcony Grill collage | `1200x800` WebP | Invisible grill aluminium mounting channel photo. |
 
 ---
 
@@ -28,12 +32,12 @@ All owner photos have been cropped to landscape `1200x800` WebP (with EXIF metad
 
 | File Path | Service / Pages Used | Dimensions | Notes |
 | :--- | :--- | :--- | :--- |
-| `public/images/services/krithik-ap-balcony-safety-net.webp` | `balcony-safety-nets`, Homepage `ServiceMatrix`, `/services`, `/services/safety-nets`, Blog | `1200x800` WebP | Primary balcony safety net photo. |
-| `public/images/services/krithik-ap-children-safety-net.webp` | `children-safety-nets`, Homepage `ServiceMatrix`, `/services`, `/services/safety-nets`, Blog | `1200x800` WebP | Primary children safety net photo. |
-| `public/images/services/krithik-ap-pet-safety-net.webp` | `pet-safety-nets`, Homepage `ServiceMatrix`, `/services`, `/services/safety-nets` | `1200x800` WebP | Primary pet safety net enclosure photo. |
-| `public/images/services/krithik-ap-pigeon-safety-net.webp` | `pigeon-safety-nets`, Homepage `ServiceMatrix`, `/services`, `/services/safety-nets`, Blog | `1200x800` WebP | Primary pigeon safety net photo. |
-| `public/images/services/krithik-ap-balcony-invisible-grill.webp` | `balcony-invisible-grills`, Homepage `ServiceMatrix`, `/services`, `/services/invisible-grills`, Blog | `1200x800` WebP | Primary balcony SS316 invisible grill photo. |
-| `public/images/services/krithik-ap-window-invisible-grill.webp` | `window-invisible-grills`, Homepage `ServiceMatrix`, `/services`, `/services/invisible-grills` | `1200x800` WebP | Primary window SS316 invisible grill photo. |
+| `public/images/services/krithik-ap-balcony-safety-net.webp` | `balcony-safety-nets`, `ServiceCategories`, `FeaturedServices`, `/services`, `/services/safety-nets`, Blog | `1200x800` WebP | Primary balcony safety net photo. |
+| `public/images/services/krithik-ap-children-safety-net.webp` | `children-safety-nets`, `FeaturedServices`, `/services`, `/services/safety-nets`, Blog | `1200x800` WebP | Primary children safety net photo. |
+| `public/images/services/krithik-ap-pet-safety-net.webp` | `pet-safety-nets`, `FeaturedServices`, `/services`, `/services/safety-nets` | `1200x800` WebP | Primary pet safety net enclosure photo. |
+| `public/images/services/krithik-ap-pigeon-safety-net.webp` | `pigeon-safety-nets`, `FeaturedServices`, `/services`, `/services/safety-nets`, Blog | `1200x800` WebP | Primary pigeon safety net photo. |
+| `public/images/services/krithik-ap-balcony-invisible-grill.webp` | `balcony-invisible-grills`, `ServiceCategories`, `FeaturedServices`, `WhyChooseUs`, `/services`, `/services/invisible-grills`, Blog | `1200x800` WebP | Primary balcony SS316 invisible grill photo. |
+| `public/images/services/krithik-ap-window-invisible-grill.webp` | `window-invisible-grills`, `FeaturedServices`, `WhyChooseUs`, `/services`, `/services/invisible-grills` | `1200x800` WebP | Primary window SS316 invisible grill photo. |
 
 ---
 

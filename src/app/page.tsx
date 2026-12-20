@@ -1,10 +1,12 @@
-import SplitHero from "@/components/sections/SplitHero";
-import ServiceMatrix from "@/components/sections/ServiceMatrix";
-import InspectionSteps from "@/components/sections/InspectionSteps";
-import HardwareStandards from "@/components/sections/HardwareStandards";
-import HomeownerPillars from "@/components/sections/HomeownerPillars";
-import VijayawadaCoverage from "@/components/sections/VijayawadaCoverage";
-import HomeFAQ from "@/components/sections/HomeFAQ";
+import HeroCarousel from "@/components/sections/HeroCarousel";
+import MarqueeTicker from "@/components/sections/MarqueeTicker";
+import ServiceCategories from "@/components/sections/ServiceCategories";
+import FeaturedServices from "@/components/sections/FeaturedServices";
+import WhyChooseUs from "@/components/sections/WhyChooseUs";
+import InstallationProcess from "@/components/sections/InstallationProcess";
+import Materials from "@/components/sections/Materials";
+import ServiceAreas from "@/components/sections/ServiceAreas";
+import FAQAccordion from "@/components/sections/FAQAccordion";
 import ContactForm from "@/components/forms/ContactForm";
 import { generateWebSiteSchema } from "@/utils/schema";
 import { siteConfig } from "@/lib/data/site";
@@ -19,13 +21,15 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteSchema) }}
       />
 
-      <SplitHero />
-      <ServiceMatrix />
-      <InspectionSteps />
-      <HardwareStandards />
-      <HomeownerPillars />
-      <VijayawadaCoverage />
-      <HomeFAQ />
+      <HeroCarousel />
+      <MarqueeTicker />
+      <ServiceCategories />
+      <FeaturedServices />
+      <WhyChooseUs />
+      <InstallationProcess />
+      <Materials />
+      <ServiceAreas />
+      <FAQAccordion />
       <ContactForm />
 
       {siteConfig.gbpUrl && (

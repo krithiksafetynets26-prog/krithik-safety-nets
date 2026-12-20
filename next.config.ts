@@ -2,8 +2,8 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    qualities: [75, 82, 85],
-    formats: ["image/avif", "image/webp"],
+    qualities: [50, 60, 75, 82, 85],
+    formats: ["image/webp"],
     minimumCacheTTL: 31536000,
   },
   async redirects() {

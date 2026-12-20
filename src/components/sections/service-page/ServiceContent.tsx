@@ -101,7 +101,7 @@ export function ServiceImages({ name, image, supportingImages }: ImageCollagePro
               alt={`${name} reference photo`}
               width={1200}
               height={800}
-              sizes="(max-width: 768px) 100vw, 33vw"
+              sizes="(max-width: 768px) 200px, 33vw"
               className="w-full h-72 md:h-full object-cover"
             />
           </div>
@@ -117,7 +117,7 @@ export function ServiceImages({ name, image, supportingImages }: ImageCollagePro
                   alt={`${name} detail reference ${idx + 1}`}
                   width={1200}
                   height={800}
-                  sizes="(max-width: 768px) 50vw, 33vw"
+                  sizes="(max-width: 768px) 160px, 33vw"
                   className="w-full h-40 md:h-56 object-cover"
                 />
               </div>
