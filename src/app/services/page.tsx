@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Shield, Eye, ArrowRight, Home } from "lucide-react";
+import { Shield, Eye, ArrowRight, Home, Layers, Trophy } from "lucide-react";
 import { Metadata } from "next";
-import { servicesList, getServicesByCategory } from "@/lib/data/services";
+import { servicesList, getServicesByCategory, ServiceCategory } from "@/lib/data/services";
 import { buildAbsoluteUrl, siteConfig } from "@/lib/data/site";
 import { generateBreadcrumbSchema } from "@/utils/schema";
 
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: `Services | ${siteConfig.shortName}`,
-    description: `6 focused safety net and SS316 invisible grill installations in ${siteConfig.city}.`,
+    description: `Safety nets, SS316 invisible grills, ceiling cloth hangers, bird spikes, and sports turf netting in ${siteConfig.city}.`,
     url: buildAbsoluteUrl("/services"),
     images: [
       {
@@ -36,14 +36,22 @@ export const metadata: Metadata = {
 export default function ServicesPage() {
   const safetyNets = getServicesByCategory("safety-nets");
   const invisibleGrills = getServicesByCategory("invisible-grills");
+  const clothHangers = getServicesByCategory("cloth-hangers");
+  const sportsNets = getServicesByCategory("sports-nets");
 
-  const categories = [
+  const categories: {
+    id: ServiceCategory;
+    name: string;
+    icon: React.ReactNode;
+    description: string;
+    items: typeof servicesList;
+  }[] = [
     {
       id: "safety-nets",
       name: `Safety Nets (${safetyNets.length} Services)`,
       icon: <Shield className="w-5 h-5 text-[#161B22]" />,
       description:
-        "UV-stabilized HDPE safety netting custom anchored for apartment balconies, toddlers, indoor pets, and humane bird exclusion.",
+        "UV-stabilized HDPE safety netting and ledge bird spikes custom anchored for balconies, children, pets, open ducts, and building facades.",
       items: safetyNets,
     },
     {
@@ -51,8 +59,24 @@ export default function ServicesPage() {
       name: `Invisible Grills (${invisibleGrills.length} Services)`,
       icon: <Eye className="w-5 h-5 text-[#161B22]" />,
       description:
-        "Nylon-coated SS316 stainless steel cable grills mounted inside aluminium channels for balconies and residential windows.",
+        "Nylon-coated SS316 stainless steel cable grills mounted inside aluminium channels for apartment balconies, sliding windows, and staircases.",
       items: invisibleGrills,
+    },
+    {
+      id: "cloth-hangers",
+      name: `Cloth Hangers (${clothHangers.length} Services)`,
+      icon: <Layers className="w-5 h-5 text-[#161B22]" />,
+      description:
+        "Pulley-operated overhead stainless steel drying rods fitted onto apartment balcony ceilings so floor space stays open.",
+      items: clothHangers,
+    },
+    {
+      id: "sports-nets",
+      name: `Sports & Cricket Nets (${sportsNets.length} Services)`,
+      icon: <Trophy className="w-5 h-5 text-[#161B22]" />,
+      description:
+        "Heavy knotted HDPE boundary and overhead netting built for cricket practice lanes, coaching academies, and box turf arenas.",
+      items: sportsNets,
     },
   ];
 

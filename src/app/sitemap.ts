@@ -21,7 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route === "" ? 1.0 : 0.8,
   }));
 
-  const categoryRoutes = ["/services/safety-nets", "/services/invisible-grills"].map((route) => ({
+  const categoryRoutes = [
+    "/services/safety-nets",
+    "/services/invisible-grills",
+    "/services/cloth-hangers",
+    "/services/sports-nets",
+  ].map((route) => ({
     url: buildAbsoluteUrl(route),
     lastModified: new Date(),
     changeFrequency: "weekly" as const,

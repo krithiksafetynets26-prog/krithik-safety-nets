@@ -51,7 +51,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const title = `${serviceDetail.name} in ${areaDetail.name} | Krithik`;
+  const brandedTitle = `${serviceDetail.name} in ${areaDetail.name} | Krithik`;
+  const shortTitle = `${serviceDetail.name} in ${areaDetail.name}`;
+  const compactTitle = `${serviceDetail.name} - ${areaDetail.name}`;
+  const title =
+    brandedTitle.length < 60
+      ? brandedTitle
+      : shortTitle.length < 60
+        ? shortTitle
+        : compactTitle.length < 60
+          ? compactTitle
+          : `${serviceDetail.name} ${areaDetail.name}`.slice(0, 59);
   const description = `${serviceDetail.shortSummary} Doorstep measurement across ${areaDetail.name}. Call ${siteConfig.phoneDisplay}.`.slice(0, 158);
 
   return {

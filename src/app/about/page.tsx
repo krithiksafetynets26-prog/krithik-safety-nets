@@ -68,7 +68,7 @@ export default function AboutPage() {
             {siteConfig.name}
           </h1>
           <p className="text-[#4B5563] text-sm sm:text-base leading-relaxed">
-            Operating from {siteConfig.addressLine}, we help apartment residents and homeowners guard open balconies, railings, and windows with neat HDPE netting and SS316 invisible grills.
+            Operating from {siteConfig.addressLine}, we help apartment residents, duplex homeowners, and sports grounds fit UV-stabilized HDPE safety nets, SS316 invisible grills, ceiling pulley cloth hangers, bird spikes, and cricket turf nets.
           </p>
         </div>
 

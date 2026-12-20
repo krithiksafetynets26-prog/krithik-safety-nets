@@ -11,6 +11,7 @@ import {
   ChevronDown,
   Shield,
   Eye,
+  Layers,
   ArrowRight,
   MapPin,
 } from "lucide-react";
@@ -21,6 +22,8 @@ import { trackPhoneClick, trackWhatsAppClick } from "@/utils/analytics";
 
 const safetyNetsServices = getServicesByCategory("safety-nets");
 const invisibleGrillsServices = getServicesByCategory("invisible-grills");
+const clothHangersServices = getServicesByCategory("cloth-hangers");
+const sportsNetsServices = getServicesByCategory("sports-nets");
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -171,36 +174,36 @@ export default function Navbar() {
 
                       {isMegaMenuOpen && (
                         <div className="fixed left-0 right-0 top-[100%] w-full bg-[#FFFFFF] shadow-2xl border-t border-[#E5E7EB] py-8 px-4 sm:px-8 rounded-b-3xl z-50 pointer-events-auto">
-                          <div className="max-w-7xl mx-auto grid grid-cols-12 gap-8 text-left">
-                            <div className="col-span-4 bg-[#FAFAFA] p-6 rounded-2xl border border-[#E5E7EB]">
+                          <div className="max-w-7xl mx-auto grid grid-cols-12 gap-6 text-left">
+                            <div className="col-span-3 bg-[#FAFAFA] p-5 rounded-2xl border border-[#E5E7EB]">
                               <div className="flex items-center gap-2 mb-4 pb-3 border-b border-[#E5E7EB]">
-                                <Shield className="w-5 h-5 text-[#161B22]" />
-                                <h3 className="text-base font-extrabold text-[#161B22]">
+                                <Shield className="w-4 h-4 text-[#161B22]" />
+                                <h3 className="text-sm font-extrabold text-[#161B22]">
                                   Safety Nets{" "}
                                   <span className="text-xs font-semibold text-[#4B5563]">
                                     ({safetyNetsServices.length})
                                   </span>
                                 </h3>
                               </div>
-                              <div className="flex flex-col gap-2.5">
+                              <div className="flex flex-col gap-2">
                                 {safetyNetsServices.map((item) => (
                                   <Link
                                     key={item.slug}
                                     href={`/services/${item.slug}`}
                                     onClick={() => setIsMegaMenuOpen(false)}
-                                    className="text-xs font-semibold text-[#1F2933] hover:text-[#161B22] hover:translate-x-1 transition-all duration-150 py-1 flex items-center gap-2 group"
+                                    className="text-xs font-semibold text-[#1F2933] hover:text-[#161B22] hover:translate-x-1 transition-all duration-150 py-0.5 flex items-center gap-2"
                                   >
-                                    <span className="w-2 h-2 rounded-full bg-[#8BC34A]"></span>
+                                    <span className="w-1.5 h-1.5 rounded-full bg-[#8BC34A] shrink-0"></span>
                                     <span>{item.name}</span>
                                   </Link>
                                 ))}
                               </div>
                             </div>
 
-                            <div className="col-span-4 bg-[#FAFAFA] p-6 rounded-2xl border border-[#E5E7EB]">
+                            <div className="col-span-3 bg-[#FAFAFA] p-5 rounded-2xl border border-[#E5E7EB]">
                               <div className="flex items-center gap-2 mb-4 pb-3 border-b border-[#E5E7EB]">
-                                <Eye className="w-5 h-5 text-[#161B22]" />
-                                <h3 className="text-base font-extrabold text-[#161B22]">
+                                <Eye className="w-4 h-4 text-[#161B22]" />
+                                <h3 className="text-sm font-extrabold text-[#161B22]">
                                   Invisible Grills{" "}
                                   <span className="text-xs font-semibold text-[#4B5563]">
                                     ({invisibleGrillsServices.length})
@@ -213,32 +216,75 @@ export default function Navbar() {
                                     key={item.slug}
                                     href={`/services/${item.slug}`}
                                     onClick={() => setIsMegaMenuOpen(false)}
-                                    className="text-xs font-semibold text-[#1F2933] hover:text-[#161B22] hover:translate-x-1 transition-all duration-150 py-1 flex items-center gap-2 group"
+                                    className="text-xs font-semibold text-[#1F2933] hover:text-[#161B22] hover:translate-x-1 transition-all duration-150 py-0.5 flex items-center gap-2"
                                   >
-                                    <span className="w-2 h-2 rounded-full bg-[#8BC34A]"></span>
+                                    <span className="w-1.5 h-1.5 rounded-full bg-[#8BC34A] shrink-0"></span>
                                     <span>{item.name}</span>
                                   </Link>
                                 ))}
                               </div>
                             </div>
 
-                            <div className="col-span-4 bg-[#F1F8E9] p-6 rounded-2xl border border-[#8BC34A]/50 flex flex-col justify-between gap-3">
+                            <div className="col-span-3 bg-[#FAFAFA] p-5 rounded-2xl border border-[#E5E7EB] flex flex-col gap-4">
+                              <div>
+                                <div className="flex items-center gap-2 mb-3 pb-2 border-b border-[#E5E7EB]">
+                                  <Layers className="w-4 h-4 text-[#161B22]" />
+                                  <h3 className="text-sm font-extrabold text-[#161B22]">
+                                    Cloth Hangers ({clothHangersServices.length})
+                                  </h3>
+                                </div>
+                                <div className="flex flex-col gap-2">
+                                  {clothHangersServices.map((item) => (
+                                    <Link
+                                      key={item.slug}
+                                      href={`/services/${item.slug}`}
+                                      onClick={() => setIsMegaMenuOpen(false)}
+                                      className="text-xs font-semibold text-[#1F2933] hover:text-[#161B22] hover:translate-x-1 transition-all duration-150 py-0.5 flex items-center gap-2"
+                                    >
+                                      <span className="w-1.5 h-1.5 rounded-full bg-[#8BC34A] shrink-0"></span>
+                                      <span>{item.name}</span>
+                                    </Link>
+                                  ))}
+                                </div>
+                              </div>
+
+                              <div>
+                                <h3 className="text-sm font-extrabold text-[#161B22] mb-2 pt-2 border-t border-[#E5E7EB]">
+                                  Sports &amp; Cricket ({sportsNetsServices.length})
+                                </h3>
+                                <div className="flex flex-col gap-2">
+                                  {sportsNetsServices.map((item) => (
+                                    <Link
+                                      key={item.slug}
+                                      href={`/services/${item.slug}`}
+                                      onClick={() => setIsMegaMenuOpen(false)}
+                                      className="text-xs font-semibold text-[#1F2933] hover:text-[#161B22] hover:translate-x-1 transition-all duration-150 py-0.5 flex items-center gap-2"
+                                    >
+                                      <span className="w-1.5 h-1.5 rounded-full bg-[#8BC34A] shrink-0"></span>
+                                      <span>{item.name}</span>
+                                    </Link>
+                                  ))}
+                                </div>
+                              </div>
+                            </div>
+
+                            <div className="col-span-3 bg-[#F1F8E9] p-5 rounded-2xl border border-[#8BC34A]/50 flex flex-col justify-between gap-3">
                               <div className="flex flex-col gap-2">
                                 <span className="text-[11px] font-extrabold text-[#161B22] uppercase tracking-wider">
                                   Doorstep Survey
                                 </span>
-                                <h4 className="text-base font-bold text-[#161B22] leading-snug">
-                                  Compare HDPE Nets &amp; SS316 Invisible Grills in Person
+                                <h4 className="text-sm font-bold text-[#161B22] leading-snug">
+                                  Compare HDPE Nets, SS316 Grills &amp; Cloth Hangers
                                 </h4>
                                 <p className="text-xs text-[#1F2933] leading-relaxed">
-                                  Schedule an on-site measurement in {siteConfig.city} to examine physical mesh and cable samples before getting a written quote.
+                                  Schedule an on-site measurement in {siteConfig.city} to examine physical mesh, cable, and pulley samples before quoting.
                                 </p>
                               </div>
                               <div className="flex flex-wrap gap-2">
                                 <Link
                                   href="/contact"
                                   onClick={() => setIsMegaMenuOpen(false)}
-                                  className="bg-[#8BC34A] hover:bg-[#7CB342] text-[#161B22] font-extrabold rounded-xl text-xs py-2.5 px-4 flex items-center justify-center gap-1.5 transition-colors"
+                                  className="bg-[#8BC34A] hover:bg-[#7CB342] text-[#161B22] font-extrabold rounded-xl text-xs py-2.5 px-3.5 flex items-center justify-center gap-1.5 transition-colors"
                                 >
                                   <span>Book Site Visit</span>
                                   <ArrowRight className="w-3.5 h-3.5" />
@@ -246,9 +292,9 @@ export default function Navbar() {
                                 <Link
                                   href="/services"
                                   onClick={() => setIsMegaMenuOpen(false)}
-                                  className="bg-[#FFFFFF] hover:bg-[#FAFAFA] text-[#161B22] border border-[#E5E7EB] font-bold rounded-xl text-xs py-2.5 px-4 transition-colors"
+                                  className="bg-[#FFFFFF] hover:bg-[#FAFAFA] text-[#161B22] border border-[#E5E7EB] font-bold rounded-xl text-xs py-2.5 px-3.5 transition-colors"
                                 >
-                                  All Services
+                                  All 14 Services
                                 </Link>
                               </div>
                             </div>
@@ -353,6 +399,28 @@ export default function Navbar() {
                             ))}
                             <div className="font-bold text-xs text-[#161B22] uppercase pt-2">Invisible Grills</div>
                             {invisibleGrillsServices.map((s) => (
+                              <Link
+                                key={s.slug}
+                                href={`/services/${s.slug}`}
+                                onClick={closeMobileMenu}
+                                className="block text-xs font-semibold text-[#1F2933] py-1"
+                              >
+                                {s.name}
+                              </Link>
+                            ))}
+                            <div className="font-bold text-xs text-[#161B22] uppercase pt-2">Cloth Hangers</div>
+                            {clothHangersServices.map((s) => (
+                              <Link
+                                key={s.slug}
+                                href={`/services/${s.slug}`}
+                                onClick={closeMobileMenu}
+                                className="block text-xs font-semibold text-[#1F2933] py-1"
+                              >
+                                {s.name}
+                              </Link>
+                            ))}
+                            <div className="font-bold text-xs text-[#161B22] uppercase pt-2">Sports &amp; Cricket Nets</div>
+                            {sportsNetsServices.map((s) => (
                               <Link
                                 key={s.slug}
                                 href={`/services/${s.slug}`}

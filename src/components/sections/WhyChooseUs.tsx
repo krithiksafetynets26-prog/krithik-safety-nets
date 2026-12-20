@@ -61,7 +61,7 @@ export default function WhyChooseUs() {
               <div className="relative w-[90%] h-[88%] rounded-3xl overflow-hidden border border-[#E5E7EB] shadow-lg bg-[#FFFFFF]">
                 <Image
                   src="/images/services/krithik-ap-balcony-invisible-grill.webp"
-                  alt="Balcony invisible grill stainless cables installed across an open terrace opening"
+                  alt="Real multi-storey apartment balcony protected with tensioned SS316 invisible grill wires"
                   width={1200}
                   height={800}
                   sizes="(max-width: 1024px) 200px, 45vw"
@@ -71,8 +71,8 @@ export default function WhyChooseUs() {
 
               <div className="absolute bottom-0 right-0 w-[56%] h-[52%] rounded-3xl overflow-hidden border-4 border-[#FFFFFF] shadow-xl bg-[#FFFFFF]">
                 <Image
-                  src="/images/services/krithik-ap-window-invisible-grill.webp"
-                  alt="Slim SS316 cable window invisible grill mounted inside an apartment window frame"
+                  src="/images/services/krithik-ap-ceiling-cloth-hanger.webp"
+                  alt="Real ceiling-mounted stainless steel pulley cloth hanger fitted neatly over a balcony"
                   width={1200}
                   height={800}
                   sizes="(max-width: 1024px) 160px, 25vw"

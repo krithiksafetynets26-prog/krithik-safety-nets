@@ -19,13 +19,13 @@ const tickerEntries = [
   },
   {
     icon: Shield,
-    label: "UV-Stabilized HDPE Nets",
+    label: "HDPE Safety Nets & Bird Spikes",
     pill: "Safety Nets",
   },
   {
     icon: Eye,
-    label: "SS316 Stainless Steel Cables",
-    pill: "Invisible Grills",
+    label: "SS316 Invisible Grills & Cloth Hangers",
+    pill: "Home Upgrades",
   },
   {
     icon: Ruler,

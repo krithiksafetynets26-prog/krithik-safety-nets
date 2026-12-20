@@ -28,47 +28,47 @@ const slides: HeroSlide[] = [
   {
     id: 1,
     image: "/images/hero/krithik-ap-hero-balcony-net.webp",
-    alt: "UV-stabilized HDPE balcony safety net enclosed cleanly along an apartment sit-out",
+    alt: "Real apartment balcony enclosed with tensioned HDPE safety netting",
     badge: `Based at ${siteConfig.addressLine}`,
-    title: "Balcony Safety Nets & Invisible Grills in Vijayawada",
+    title: "Safety Nets, Invisible Grills & Cloth Hangers in Vijayawada",
     subtitle:
-      "Doorstep measurement and custom installation for flat balconies, toddlers, indoor pets, pigeons, and residential windows.",
+      "Doorstep measurement and custom fitting for balcony nets, SS316 invisible grills, ceiling pulley cloth hangers, bird spikes, and cricket practice nets.",
   },
   {
     id: 2,
     image: "/images/hero/krithik-ap-hero-invisible-grill.webp",
-    alt: "Marine-grade SS316 nylon-coated cable balcony invisible grill inside extruded aluminium track",
+    alt: "Real apartment balcony fitted with vertical SS316 stainless steel cable invisible grill",
     badge: "Marine-Grade SS316 Cable Grills",
     title: "Open Skyline Views Without Bulky Iron Bars",
     subtitle:
-      "Nylon-jacketed stainless steel wire grills tensioned neatly in aluminium channels for bright, ventilated apartments.",
+      "Nylon-jacketed stainless steel wire grills tensioned neatly in aluminium channels for bright, ventilated apartments and duplex staircases.",
   },
   {
     id: 3,
     image: "/images/hero/krithik-ap-hero-children-net.webp",
-    alt: "Closely anchored HDPE child-protection netting spanning an upper-storey flat balcony",
+    alt: "Real balcony child-protection HDPE netting guarding an apartment railing",
     badge: "Family-Focused Balcony Mesh",
     title: "Child & Pet Perimeter Netting Tailored to Your Flat",
     subtitle:
-      "Smooth knotted cordage anchored flush around railings and side corners to keep kids and indoor pets secure.",
+      "Smooth knotted cordage anchored flush around railings, duct shafts, and side corners to keep kids and pets protected.",
   },
   {
     id: 4,
-    image: "/images/hero/krithik-ap-hero-pigeon-net.webp",
-    alt: "Fine low-glare anti-bird netting sealing an apartment utility balcony",
-    badge: "Humane Bird Exclusion",
-    title: "Clean Utility Balconies & AC Ledges Free of Roosting Birds",
+    image: "/images/hero/krithik-ap-hero-cloth-hanger.webp",
+    alt: "Real ceiling pulley stainless steel cloth drying rack fitted on an apartment balcony",
+    badge: "Space-Saving Ceiling Pulley Racks",
+    title: "Ceiling & Balcony Cloth Hangers Leaving Floors Open",
     subtitle:
-      "Low-visibility HDPE netting fitted around overhead slabs and split-AC pipes to stop pigeon nesting naturally.",
+      "Independent lift-cord stainless steel drying rods mounted neatly onto balcony soffits above sliding doors and utility bays.",
   },
   {
     id: 5,
-    image: "/images/hero/krithik-ap-hero-window-grill.webp",
-    alt: "Inside-reveal SS316 stainless steel cable window invisible grill allowing bedroom ventilation",
-    badge: "Reveal-Mounted Window Grills",
-    title: "Ventilated Bedroom Windows Protected with Slim Wires",
+    image: "/images/hero/krithik-ap-hero-sports-net.webp",
+    alt: "Real green outdoor cricket practice net cage built over synthetic practice turf",
+    badge: "Box Cricket & Turf Netting",
+    title: "Heavy-Duty Cricket Practice & Sports Turf Enclosures",
     subtitle:
-      "Compact inside-reveal tracks keep sliding shutters unobstructed while letting cool evening air flow indoors.",
+      "Knotted HDPE boundary walls and overhead sports netting rigged for coaching academies, terraces, and multi-sport grounds.",
   },
 ];
 

@@ -56,8 +56,8 @@ export default function Footer() {
             <h3 className="text-[#FFFFFF] font-extrabold text-base mb-6 tracking-wide relative after:content-[''] after:absolute after:bottom-[-8px] after:left-0 after:w-12 after:h-0.5 after:bg-[#8BC34A]">
               Installations
             </h3>
-            <ul className="space-y-3 text-sm">
-              {servicesList.map((service) => (
+            <ul className="space-y-2.5 text-sm">
+              {servicesList.slice(0, 8).map((service) => (
                 <li key={service.slug}>
                   <Link
                     href={`/services/${service.slug}`}
@@ -68,6 +68,15 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              <li>
+                <Link
+                  href="/services"
+                  className="text-[#8BC34A] font-bold hover:underline inline-flex items-center gap-1.5 pt-1 text-xs uppercase tracking-wider"
+                >
+                  <span>View All {servicesList.length} Services</span>
+                  <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                </Link>
+              </li>
             </ul>
           </div>
 

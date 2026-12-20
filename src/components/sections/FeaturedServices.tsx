@@ -4,11 +4,21 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { LazyMotion, m, AnimatePresence } from "framer-motion";
-const loadFeatures = () => import("@/lib/motionFeatures").then((mod) => mod.default);
 import { ArrowRight, Maximize2, X } from "lucide-react";
-import { servicesList, ServiceCategory } from "@/lib/data/services";
+import {
+  servicesList,
+  getServicesByCategory,
+  ServiceCategory,
+} from "@/lib/data/services";
+
+const loadFeatures = () => import("@/lib/motionFeatures").then((mod) => mod.default);
 
 type FilterOption = "all" | ServiceCategory;
+
+const safetyNetCount = getServicesByCategory("safety-nets").length;
+const invisibleGrillCount = getServicesByCategory("invisible-grills").length;
+const clothHangerCount = getServicesByCategory("cloth-hangers").length;
+const sportsNetCount = getServicesByCategory("sports-nets").length;
 
 export default function FeaturedServices() {
   const [filter, setFilter] = useState<FilterOption>("all");
@@ -20,25 +30,27 @@ export default function FeaturedServices() {
       : servicesList.filter((svc) => svc.category === filter);
 
   const tabs: { id: FilterOption; label: string }[] = [
-    { id: "all", label: "All Installations (6)" },
-    { id: "safety-nets", label: "Safety Nets (4)" },
-    { id: "invisible-grills", label: "Invisible Grills (2)" },
+    { id: "all", label: `All Services (${servicesList.length})` },
+    { id: "safety-nets", label: `Safety Nets (${safetyNetCount})` },
+    { id: "invisible-grills", label: `Invisible Grills (${invisibleGrillCount})` },
+    { id: "cloth-hangers", label: `Cloth Hangers (${clothHangerCount})` },
+    { id: "sports-nets", label: `Sports & Cricket (${sportsNetCount})` },
   ];
 
   return (
     <LazyMotion features={loadFeatures}>
       <section className="bg-[#FFFFFF] py-20 border-b border-[#E5E7EB]" id="services">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
             <div className="max-w-2xl space-y-2.5">
               <span className="inline-block px-3.5 py-1 rounded-full bg-[#F1F8E9] border border-[#8BC34A]/60 text-[#161B22] text-xs font-extrabold uppercase tracking-wider">
-                6 Specialized Services
+                {servicesList.length} Specialized Installations
               </span>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-[#161B22] tracking-tight">
-                Select Your Balcony or Window Setup
+                Browse Every Net, Grill, Cloth Hanger &amp; Turf Setup
               </h2>
               <p className="text-sm sm:text-base text-[#4B5563]">
-                Inspect specifications, hardware notes, and maintenance answers for each confirmed installation.
+                Inspect specifications, real site photos, and maintenance answers across all residential and commercial options.
               </p>
             </div>
 
@@ -52,7 +64,7 @@ export default function FeaturedServices() {
                     role="tab"
                     aria-selected={active}
                     onClick={() => setFilter(tab.id)}
-                    className={`px-4 py-2 rounded-full text-xs font-extrabold transition-colors cursor-pointer ${
+                    className={`px-3.5 py-2 rounded-full text-xs font-extrabold transition-colors cursor-pointer ${
                       active
                         ? "bg-[#161B22] text-[#FFFFFF]"
                         : "bg-[#FAFAFA] border border-[#E5E7EB] text-[#1F2933] hover:border-[#8BC34A]"
@@ -66,14 +78,14 @@ export default function FeaturedServices() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <AnimatePresence mode="popLayout">
+            <AnimatePresence initial={false}>
               {visibleServices.map((service) => (
                 <m.article
                   key={service.slug}
                   initial={{ opacity: 0, scale: 0.96 }}
                   animate={{ opacity: 1, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.96 }}
-                  transition={{ duration: 0.25 }}
+                  transition={{ duration: 0.22 }}
                   className="bg-[#FAFAFA] rounded-3xl overflow-hidden border border-[#E5E7EB] hover:border-[#8BC34A] shadow-xs hover:shadow-md transition-all flex flex-col group"
                 >
                   <div className="relative h-64 w-full overflow-hidden bg-[#FFFFFF]">

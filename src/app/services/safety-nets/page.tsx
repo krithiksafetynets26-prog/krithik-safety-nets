@@ -8,7 +8,7 @@ import { generateBreadcrumbSchema } from "@/utils/schema";
 
 export const metadata: Metadata = {
   title: `Safety Nets ${siteConfig.city}`,
-  description: `Balcony, child, pet, and pigeon safety nets fitted from ${siteConfig.addressLine}. Call ${siteConfig.phoneDisplay} for doorstep measurement.`,
+  description: `Balcony, child, pet, pigeon, duct & building safety nets plus bird spikes installed from ${siteConfig.addressLine}. Call ${siteConfig.phoneDisplay}.`,
   alternates: {
     canonical: "/services/safety-nets",
   },
@@ -70,11 +70,11 @@ export default function SafetyNetsCategoryPage() {
             Safety Nets ({categoryServices.length} Services)
           </h1>
           <p className="text-[#4B5563] text-sm sm:text-base leading-relaxed">
-            Custom-measured UV-stabilized HDPE safety netting for balconies, toddlers, indoor pets, and humane bird control across {siteConfig.city}.
+            Custom-measured UV-stabilized HDPE netting and anti-bird spikes for residential balconies, toddlers, pets, vertical duct shafts, and facades across {siteConfig.city}.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {categoryServices.map((service) => (
             <div
               key={service.slug}

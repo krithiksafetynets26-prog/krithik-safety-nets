@@ -1,6 +1,6 @@
 # Images & Brand Assets Inventory (`krithik-ap-*`)
 
-All owner photos have been cropped to landscape `1200x800` WebP (with EXIF metadata stripped) and moved into structured folders under `public/images/` using neutral `krithik-ap-*` filenames. Temporary placeholder logo and K-monogram icons remain ready for in-place replacement with final client brand artwork.
+All photography has been sourced from real site photos (zero AI-generated renders), cropped to landscape `1200x800` WebP (EXIF metadata stripped), and stored under `public/images/` using neutral `krithik-ap-*` filenames.
 
 ---
 
@@ -13,47 +13,64 @@ All owner photos have been cropped to landscape `1200x800` WebP (with EXIF metad
 
 ---
 
-## 2. Hero & Material Photos (`1200x800`, EXIF-Stripped WebP)
+## 2. Hero Carousel & Material Real Photos (`1200x800`, EXIF-Stripped WebP)
 
 | File Path | Where Used | Dimensions | Notes |
 | :--- | :--- | :--- | :--- |
-| `public/images/hero/krithik-ap-hero-balcony-net.webp` | Homepage `HeroCarousel` Slide 1 (LCP image) & Pigeon Net detail collage | `1200x800` WebP | Balcony safety net photo optimized under ~110 KB for mobile LCP. |
-| `public/images/hero/krithik-ap-hero-invisible-grill.webp` | Homepage `HeroCarousel` Slide 2 | `1200x800` WebP | Balcony invisible grill carousel photo. |
-| `public/images/hero/krithik-ap-hero-children-net.webp` | Homepage `HeroCarousel` Slide 3 | `1200x800` WebP | Children safety net carousel photo. |
-| `public/images/hero/krithik-ap-hero-pigeon-net.webp` | Homepage `HeroCarousel` Slide 4 | `1200x800` WebP | Pigeon safety net carousel photo. |
-| `public/images/hero/krithik-ap-hero-window-grill.webp` | Homepage `HeroCarousel` Slide 5 | `1200x800` WebP | Window invisible grill carousel photo. |
-| `public/images/materials/krithik-ap-hdpe-netting.webp` | Homepage `Materials` & Service detail collages | `1200x800` WebP | UV-stabilized HDPE safety netting photo. |
-| `public/images/materials/krithik-ap-ss316-cable.webp` | Homepage `Materials` & Invisible Grill collages | `1200x800` WebP | SS316 invisible grill cable span photo. |
-| `public/images/materials/krithik-ap-aluminium-track.webp` | Homepage `Materials` & Balcony Grill collage | `1200x800` WebP | Invisible grill aluminium mounting channel photo. |
+| `public/images/hero/krithik-ap-hero-balcony-net.webp` | Homepage `HeroCarousel` Slide 1 (LCP) & Balcony Safety Net detail | `1200x800` WebP | Real balcony safety net photo optimized under ~90 KB for mobile LCP. |
+| `public/images/hero/krithik-ap-hero-invisible-grill.webp` | Homepage `HeroCarousel` Slide 2 & Balcony Invisible Grill detail | `1200x800` WebP | Real balcony invisible grill photo. |
+| `public/images/hero/krithik-ap-hero-children-net.webp` | Homepage `HeroCarousel` Slide 3 & Children Net detail | `1200x800` WebP | Real children balcony safety net photo. |
+| `public/images/hero/krithik-ap-hero-cloth-hanger.webp` | Homepage `HeroCarousel` Slide 4 & Cloth Hanger detail | `1200x800` WebP | Real ceiling pulley cloth hanger photo. |
+| `public/images/hero/krithik-ap-hero-sports-net.webp` | Homepage `HeroCarousel` Slide 5 & Cricket/Sports details | `1200x800` WebP | Real green cricket turf enclosure photo. |
+| `public/images/materials/krithik-ap-hdpe-netting.webp` | Homepage `Materials` & Safety Net detail collages | `1200x800` WebP | Real UV-stabilized HDPE safety netting photo. |
+| `public/images/materials/krithik-ap-ss316-cable.webp` | Homepage `Materials` & Invisible Grill collages | `1200x800` WebP | Real SS316 cable spools warehouse photo. |
+| `public/images/materials/krithik-ap-aluminium-track.webp` | Homepage `Materials` & Invisible Grill collages | `1200x800` WebP | Real aluminium mounting channel workshop photo. |
 
 ---
 
-## 3. Core 6 Service Photos (`1200x800`, EXIF-Stripped WebP)
+## 3. Core 14 Service Photos (`1200x800`, EXIF-Stripped Real WebP)
 
-| File Path | Service / Pages Used | Dimensions | Notes |
-| :--- | :--- | :--- | :--- |
-| `public/images/services/krithik-ap-balcony-safety-net.webp` | `balcony-safety-nets`, `ServiceCategories`, `FeaturedServices`, `/services`, `/services/safety-nets`, Blog | `1200x800` WebP | Primary balcony safety net photo. |
-| `public/images/services/krithik-ap-children-safety-net.webp` | `children-safety-nets`, `FeaturedServices`, `/services`, `/services/safety-nets`, Blog | `1200x800` WebP | Primary children safety net photo. |
-| `public/images/services/krithik-ap-pet-safety-net.webp` | `pet-safety-nets`, `FeaturedServices`, `/services`, `/services/safety-nets` | `1200x800` WebP | Primary pet safety net enclosure photo. |
-| `public/images/services/krithik-ap-pigeon-safety-net.webp` | `pigeon-safety-nets`, `FeaturedServices`, `/services`, `/services/safety-nets`, Blog | `1200x800` WebP | Primary pigeon safety net photo. |
-| `public/images/services/krithik-ap-balcony-invisible-grill.webp` | `balcony-invisible-grills`, `ServiceCategories`, `FeaturedServices`, `WhyChooseUs`, `/services`, `/services/invisible-grills`, Blog | `1200x800` WebP | Primary balcony SS316 invisible grill photo. |
-| `public/images/services/krithik-ap-window-invisible-grill.webp` | `window-invisible-grills`, `FeaturedServices`, `WhyChooseUs`, `/services`, `/services/invisible-grills` | `1200x800` WebP | Primary window SS316 invisible grill photo. |
+| File Path | Service / Pages Used | Dimensions |
+| :--- | :--- | :--- |
+| `public/images/services/krithik-ap-balcony-safety-net.webp` | `balcony-safety-nets`, `ServiceCategories`, `/services`, `/services/safety-nets` | `1200x800` WebP |
+| `public/images/services/krithik-ap-children-safety-net.webp` | `children-safety-nets`, `FeaturedServices`, `/services/safety-nets` | `1200x800` WebP |
+| `public/images/services/krithik-ap-pet-safety-net.webp` | `pet-safety-nets`, `FeaturedServices`, `/services/safety-nets` | `1200x800` WebP |
+| `public/images/services/krithik-ap-pigeon-safety-net.webp` | `pigeon-safety-nets`, `FeaturedServices`, `/services/safety-nets` | `1200x800` WebP |
+| `public/images/services/krithik-ap-duct-area-safety-net.webp` | `duct-area-safety-nets`, `FeaturedServices`, `/services/safety-nets` | `1200x800` WebP |
+| `public/images/services/krithik-ap-building-safety-net.webp` | `building-safety-nets`, `FeaturedServices`, `/services/safety-nets` | `1200x800` WebP |
+| `public/images/services/krithik-ap-bird-spikes.webp` | `bird-spikes`, `FeaturedServices`, `/services/safety-nets` | `1200x800` WebP |
+| `public/images/services/krithik-ap-balcony-invisible-grill.webp` | `balcony-invisible-grills`, `ServiceCategories`, `WhyChooseUs`, `/services/invisible-grills` | `1200x800` WebP |
+| `public/images/services/krithik-ap-window-invisible-grill.webp` | `window-invisible-grills`, `FeaturedServices`, `/services/invisible-grills` | `1200x800` WebP |
+| `public/images/services/krithik-ap-staircase-invisible-grill.webp` | `staircase-invisible-grills`, `FeaturedServices`, `/services/invisible-grills` | `1200x800` WebP |
+| `public/images/services/krithik-ap-ceiling-cloth-hanger.webp` | `ceiling-cloth-hangers`, `ServiceCategories`, `WhyChooseUs`, `/services/cloth-hangers` | `1200x800` WebP |
+| `public/images/services/krithik-ap-balcony-cloth-hanger.webp` | `balcony-cloth-hangers`, `FeaturedServices`, `/services/cloth-hangers` | `1200x800` WebP |
+| `public/images/services/krithik-ap-cricket-practice-net.webp` | `cricket-practice-nets`, `FeaturedServices`, `/services/sports-nets` | `1200x800` WebP |
+| `public/images/services/krithik-ap-sports-net.webp` | `sports-nets`, `ServiceCategories`, `FeaturedServices`, `/services/sports-nets` | `1200x800` WebP |
 
 ---
 
-## 4. Supporting Service Detail Collage Photos (`1200x800`, EXIF-Stripped WebP)
+## 4. Supporting Service Detail Collage Photos (`1200x800`, EXIF-Stripped Real WebP)
 
 | File Path | Where Used | Dimensions |
 | :--- | :--- | :--- |
-| `public/images/services/krithik-ap-balcony-net-detail.webp` | `balcony-safety-nets` & `children-safety-nets` detail pages | `1200x800` WebP |
-| `public/images/services/krithik-ap-children-net-detail.webp` | `children-safety-nets` detail page | `1200x800` WebP |
-| `public/images/services/krithik-ap-pet-net-detail.webp` | `pet-safety-nets` detail page | `1200x800` WebP |
-| `public/images/services/krithik-ap-pigeon-net-detail.webp` | `pigeon-safety-nets` detail page | `1200x800` WebP |
-| `public/images/services/krithik-ap-balcony-grill-detail.webp` | `balcony-invisible-grills` detail page | `1200x800` WebP |
-| `public/images/services/krithik-ap-window-grill-detail.webp` | `window-invisible-grills` detail page | `1200x800` WebP |
-| `public/images/services/krithik-ap-net-install-detail.webp` | Safety net detail pages (anchoring/fitting photo) | `1200x800` WebP |
-| `public/images/services/krithik-ap-grill-install-detail.webp` | Invisible grill detail pages (cable/track fitting photo) | `1200x800` WebP |
-| `public/images/services/krithik-ap-anchor-check-detail.webp` | Service detail pages (perimeter tension/check photo) | `1200x800` WebP |
+| `public/images/services/krithik-ap-balcony-net-detail.webp` | Safety net detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-children-net-detail.webp` | `children-safety-nets` detail collage | `1200x800` WebP |
+| `public/images/services/krithik-ap-pet-net-detail.webp` | `pet-safety-nets` detail collage | `1200x800` WebP |
+| `public/images/services/krithik-ap-pigeon-net-detail.webp` | Pigeon, duct & bird spikes detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-balcony-grill-detail.webp` | Invisible grill detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-window-grill-detail.webp` | `window-invisible-grills` detail collage | `1200x800` WebP |
+| `public/images/services/krithik-ap-net-install-detail.webp` | Safety net detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-grill-install-detail.webp` | `staircase-invisible-grills` detail collage | `1200x800` WebP |
+| `public/images/services/krithik-ap-anchor-check-detail.webp` | Invisible grill detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-cloth-hanger-detail-1.webp` | Cloth hanger detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-cloth-hanger-detail-2.webp` | Cloth hanger detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-cloth-hanger-detail-3.webp` | Cloth hanger detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-cricket-turf-detail.webp` | Cricket & sports turf detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-sports-turf-detail.webp` | Cricket & sports turf detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-construction-net-detail.webp` | `building-safety-nets` detail collage | `1200x800` WebP |
+| `public/images/services/krithik-ap-factory-net-detail.webp` | Building & sports net detail collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-duct-shaft-detail.webp` | Duct, building & bird spikes collages | `1200x800` WebP |
+| `public/images/services/krithik-ap-spikes-detail.webp` | `bird-spikes` detail collage | `1200x800` WebP |
 
 ---
 

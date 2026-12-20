@@ -188,8 +188,16 @@ function getKrithikPages() {
     "children-safety-nets",
     "pet-safety-nets",
     "pigeon-safety-nets",
+    "duct-area-safety-nets",
+    "building-safety-nets",
+    "bird-spikes",
     "balcony-invisible-grills",
     "window-invisible-grills",
+    "staircase-invisible-grills",
+    "ceiling-cloth-hangers",
+    "balcony-cloth-hangers",
+    "cricket-practice-nets",
+    "sports-nets",
   ];
 
   const blogSlugs = [
@@ -270,6 +278,14 @@ function getKrithikPages() {
     {
       route: "/services/invisible-grills",
       files: [r("src/app/services/invisible-grills/page.tsx"), r("src/lib/data/services.ts")],
+    },
+    {
+      route: "/services/cloth-hangers",
+      files: [r("src/app/services/cloth-hangers/page.tsx"), r("src/lib/data/services.ts")],
+    },
+    {
+      route: "/services/sports-nets",
+      files: [r("src/app/services/sports-nets/page.tsx"), r("src/lib/data/services.ts")],
     },
     {
       route: "/areas",

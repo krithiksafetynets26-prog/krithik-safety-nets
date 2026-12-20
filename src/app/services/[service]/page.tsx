@@ -24,12 +24,20 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const pageTitle = `${serviceDetail.name} ${siteConfig.city}`;
+  const longTitle = `${serviceDetail.name} in ${siteConfig.city} | ${siteConfig.shortName}`;
+  const midTitle = `${serviceDetail.name} ${siteConfig.city} | Krithik`;
+  const shortTitle = `${serviceDetail.name} | ${siteConfig.city}`;
+  const pageTitle =
+    longTitle.length < 60
+      ? longTitle
+      : midTitle.length < 60
+        ? midTitle
+        : shortTitle;
   const ogTitle = `${serviceDetail.name} in ${siteConfig.city} | ${siteConfig.shortName}`;
   const description = `${serviceDetail.shortSummary} Call ${siteConfig.phoneDisplay} for doorstep measurement in ${siteConfig.city}.`.slice(0, 158);
 
   return {
-    title: pageTitle,
+    title: { absolute: pageTitle },
     description,
     alternates: {
       canonical: `/services/${resolvedParams.service}`,
