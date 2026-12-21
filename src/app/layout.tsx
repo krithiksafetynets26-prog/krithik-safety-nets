@@ -25,7 +25,9 @@ const bodyFont = Source_Sans_3({
 
 const GA4_ID = process.env.NEXT_PUBLIC_GA4_ID || "";
 const ADS_ID = process.env.NEXT_PUBLIC_ADS_ID || "";
-const GSC_VERIFICATION = process.env.NEXT_PUBLIC_GSC_VERIFICATION || "";
+const GSC_VERIFICATION =
+  process.env.NEXT_PUBLIC_GSC_VERIFICATION ||
+  "lRiYboKmzentXgCtDOfEubJRZAe61WLdZLtu0KU4f8A";
 const PRIMARY_TAG_ID = ADS_ID || GA4_ID;
 
 export const metadata: Metadata = {
