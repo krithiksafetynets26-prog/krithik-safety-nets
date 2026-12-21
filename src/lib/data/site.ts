@@ -1,8 +1,15 @@
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "").replace(/\/+$/, "");
+const FALLBACK_SITE_URL = "https://krithiksafetynets.in";
+
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : FALLBACK_SITE_URL)
+).replace(/\/+$/, "");
 
 export function buildAbsoluteUrl(path: string): string {
   const normalizedPath = path.startsWith("/") ? path : `/${path}`;
-  return SITE_URL ? `${SITE_URL}${normalizedPath}` : normalizedPath;
+  return `${SITE_URL}${normalizedPath}`;
 }
 
 export const siteConfig = {
