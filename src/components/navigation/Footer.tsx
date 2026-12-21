@@ -1,8 +1,9 @@
 import Link from "next/link";
-import { Phone, Mail, MapPin, Clock, ArrowRight } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, ArrowRight, ShieldCheck } from "lucide-react";
 import Logo from "../ui/Logo";
 import TrackedLink from "../shared/TrackedLink";
 import { siteConfig } from "@/lib/data/site";
+import { claimsConfig } from "@/lib/data/claims";
 import { servicesList } from "@/lib/data/services";
 import { confirmedAreas } from "@/lib/data/areas";
 
@@ -22,6 +23,19 @@ export default function Footer() {
               <div className="flex items-center gap-3 text-sm text-[#E5E7EB]">
                 <Clock className="w-4 h-4 text-[#8BC34A] shrink-0" />
                 <span>{siteConfig.hours}</span>
+              </div>
+            )}
+            {(claimsConfig.yearsExperience || claimsConfig.warrantyYears) && (
+              <div className="flex items-center gap-3 text-sm text-[#E5E7EB]">
+                <ShieldCheck className="w-4 h-4 text-[#8BC34A] shrink-0" />
+                <span>
+                  {[
+                    claimsConfig.yearsExperience ? `${claimsConfig.yearsExperience} Experience` : null,
+                    claimsConfig.warrantyYears ? `${claimsConfig.warrantyYears} Years Warranty` : null,
+                  ]
+                    .filter(Boolean)
+                    .join(" • ")}
+                </span>
               </div>
             )}
           </div>

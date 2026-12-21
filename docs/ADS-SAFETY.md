@@ -10,7 +10,7 @@ Use this checklist before launching Search Ads or Local Campaigns for **Krithik 
 - [ ] Opening hours confirmed and added to `siteConfig.hours`.
 
 ## 2. Claim & Offer Guardrails (Misrepresentation Avoidance)
-- [ ] **No unconfirmed claims live**: Do not advertise unapproved year-counts, installation counts, star ratings, customer testimonials, discounts (`offers.active = false`), or guarantees (`claims.warrantyYears = null`) unless written documentation exists and matches across Website + Ad Copy + GBP.
+- [ ] **Only confirmed claims live**: Warranty (`10 Years Warranty`) and experience (`10+ Years Experience`) are enabled per client confirmation — make sure invoice/receipt wording matches ad copy cleanly, and do not add unapproved installation counts, star ratings, customer testimonials, discounts (`offers.active = false`), or certifications unless written documentation exists.
 - [ ] **No fake pricing or calculators**: Keep written-quote-after-measurement messaging consistent between ads and landing pages (`pricing.ts` stays disabled unless standard rate cards are confirmed).
 - [ ] **6 Confirmed Services only**: Ad groups must target only the 6 active pages:
   - `/services/balcony-safety-nets`

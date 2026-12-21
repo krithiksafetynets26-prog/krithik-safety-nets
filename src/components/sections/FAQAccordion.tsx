@@ -5,6 +5,7 @@ import { LazyMotion, m, AnimatePresence } from "framer-motion";
 const loadFeatures = () => import("@/lib/motionFeatures").then((mod) => mod.default);
 import { Plus, Minus, HelpCircle } from "lucide-react";
 import { siteConfig } from "@/lib/data/site";
+import { claimsConfig } from "@/lib/data/claims";
 
 interface FAQEntry {
   id: number;
@@ -36,6 +37,15 @@ const faqs: FAQEntry[] = [
     answer:
       "Safety nets need only periodic dusting or a light plain-water rinse, while nylon-coated SS316 invisible grill cables wipe clean easily with a soft damp cloth without needing repainting.",
   },
+  ...(claimsConfig.warrantyYears
+    ? [
+        {
+          id: 5,
+          question: `Does ${siteConfig.shortName} provide a warranty on safety nets and invisible grills?`,
+          answer: `Yes. Backed by ${claimsConfig.yearsExperience ?? "seasoned"} hands-on fitting experience, we provide a ${claimsConfig.warrantyYears}-year warranty covering installation workmanship and premature material degradation under normal residential use.`,
+        },
+      ]
+    : []),
 ];
 
 export default function FAQAccordion() {

@@ -27,11 +27,11 @@ export const allAreas: AreaItem[] = [
     serviceConfirmed: true,
     indexable: true,
     tagline:
-      "Safety nets & SS316 invisible grills from Benz Circle, Vijayawada — doorstep measurement and clean fitting.",
+      "Stationed at Benz Circle in Vijayawada — tape-measured polymer barriers and stainless wire enclosures.",
     intro:
-      "Operating from Benz Circle in Vijayawada, Krithik Safety Nets & Invisible Grills visits homes and apartments across NTR district to take accurate balcony and window measurements before providing a written quotation. From established residential lanes off MG Road, Governorpet, Patamata, and Moghalrajpuram to expanding apartment blocks in Kanuru, Poranki, Gunadala, Bhavanipuram, Gollapudi, and along the Tadepalli corridor, our technicians carry physical UV-stabilized HDPE netting and SS316 stainless steel cable track samples directly to your flat so you can inspect material gauge, hook hardware, and cord thickness in person prior to scheduling installation.",
+      "Dispatched right out of Benz Circle inside Vijayawada, Krithik Safety Nets & Invisible Grills sends experienced technicians across NTR district to tape-measure sit-outs, shafts, and window reveals prior to writing up a firm estimate. Whether your property stands beside central avenues near MG Road, Governorpet, Patamata, and Moghalrajpuram or newer apartment towers through Kanuru, Poranki, Gunadala, Bhavanipuram, Gollapudi, and along the Tadepalli side, our field crew brings monofilament HDPE swatches and marine-grade wire tracks straight to your door so families can check mesh gauge, fastener build, and tensioning quality firsthand before booking work.",
     housingNotes:
-      "Homes across Vijayawada combine older independent multi-storey houses, compact builder-floor apartments, and taller gated communities. Around Benz Circle, Moghalrajpuram, Patamata, and Gunadala, recessed utility wash areas, narrow side ducts, and split-AC ledges frequently attract roosting pigeons, making low-glare pigeon safety nets a practical barrier that keeps drying spaces, washing machines, and outdoor units clean without blocking sunlight. Along Kanuru, Poranki, Bhavanipuram, and the Tadepalli corridor, wider apartment balconies and tall sliding bedroom windows prompt families with toddlers or indoor pets to choose full-height balcony safety nets, children safety nets, pet safety nets, and minimalist SS316 balcony or window invisible grills. When households want to keep cross-ventilation flowing through bedroom windows next to beds or study desks, compact reveal-mounted window invisible grills eliminate wide opening risks without heavy wrought-iron bars. Meanwhile, open sit-outs overlooking busy residential streets benefit from tightly tensioned HDPE child and pet safety enclosures anchored neatly around pillars and parapet edges. Intense Vijayawada summer heat, Krishna river humidity, and seasonal monsoon gusts test exterior hardware year-round, which is why UV-stabilized HDPE twine and nylon-coated SS316 stainless steel cables suit local conditions well. Every doorstep measurement visit covers balcony and window geometry checks, society or RWA-friendly alignment suggestions, and a clear written quotation without guesswork. Afterward, our fitters test anchor hold, align corner cables neatly, and sweep residual masonry dust clear before handing over finished openings.",
+      "Residential architecture throughout Vijayawada spans classic terraced residences, four-storey apartment blocks, and tall modern gated complexes. Around Benz Circle, Moghalrajpuram, Patamata, and Gunadala, recessed utility wash areas, narrow air shafts, and condenser brackets constantly draw nesting pigeons, making fine avian exclusion netting an airy shield that stops droppings on laundry lines and AC compressors while passing sunlight cleanly. Out in Kanuru, Poranki, Bhavanipuram, and across the Tadepalli corridor, broad apartment verandas and floor-length sliders encourage households raising active youngsters or indoor dogs and cats to opt for vertical toddler guards, heavy animal enclosures, and minimalist stainless cable systems across open railings and sleeping quarters. Where families want brisk cross-breezes through bedroom sliders near beds or desks without boxy iron cages, narrow reveal-fitted wire barriers cut fall hazards cleanly. Facing sunlit neighborhood roads, tightly knotted UV-resistant polyethylene cordage secures corners cleanly along columns and parapet coping. Scorching Vijayawada summers, Krishna river moisture, and gusty monsoon rains demand exterior hardware engineered for long outdoor exposure—which is why polymer-stabilized cordage and nylon-sheathed 316-grade stainless wire hold firm year after year under our 10-year warranty backing 10+ years of local trade craft. Every home survey covers exact span checks, RWA-conscious anchor alignment, written cost clarity upfront, pull-testing along every clamp, and spotless site sweeping once fitting finishes.",
     localities: [
       "Benz Circle",
       "MG Road",
@@ -48,30 +48,30 @@ export const allAreas: AreaItem[] = [
     ],
     faqs: [
       {
-        question: "Where does Krithik Safety Nets & Invisible Grills operate from in Vijayawada?",
+        question: "Where in Vijayawada does Krithik dispatch installation teams from?",
         answer:
-          "Our base is at Benz Circle, Vijayawada, Andhra Pradesh. Reach us at +91 81435 03715 to arrange an on-site measurement at your apartment or independent house.",
+          "Our headquarters sits at Benz Circle, Vijayawada, Andhra Pradesh. Dial +91 81435 03715 anytime to line up a home survey across nearby colonies or apartment towers.",
       },
       {
-        question: "Is there any fee for a balcony or window measurement visit in Vijayawada?",
+        question: "Are Vijayawada site surveys and sample viewings billed?",
         answer:
-          "No. Doorstep measurements, physical material sample demos, and written estimates across Vijayawada neighborhoods carry no inspection charge.",
+          "Not at all. Visiting your flat to pull tape measurements, display twine and wire swatches, and hand over a written quote incurs zero survey fee.",
       },
       {
-        question: "Which Vijayawada localities do your technicians visit?",
+        question: "What neighborhoods across Vijayawada receive technician visits?",
         answer:
-          "We regularly visit Benz Circle, MG Road, Kanuru, Moghalrajpuram, Bhavanipuram, Poranki, Gunadala, Patamata, Governorpet, Gollapudi, and apartments along the Tadepalli corridor.",
+          "Crews cover Benz Circle, MG Road, Kanuru, Moghalrajpuram, Bhavanipuram, Poranki, Gunadala, Patamata, Governorpet, Gollapudi, and residences lining the Tadepalli stretch.",
       },
       {
-        question: "How much time does installation take at a Vijayawada apartment?",
+        question: "What duration should residents plan for apartment fitting in Vijayawada?",
         answer:
-          "Safety net setups for balconies, children, pets, or pigeons generally finish in 2 to 4 hours, while balcony and window invisible grill jobs take roughly 3 to 6 hours depending on span count.",
+          "Most HDPE balcony, child, pet, or pigeon enclosures wrap up inside a half-day window, whereas multi-span stainless wire grill frames generally occupy half to most of an afternoon.",
       },
     ],
     verifyNotes: [
-      "Confirm exact door number and PIN code at Benz Circle, Vijayawada with client.",
-      "Confirm outer boundary limits along Tadepalli corridor (Guntur district border) and rural suburbs.",
-      "Confirm Google Business Profile URL once active.",
+      "Exact door number and PIN code at Benz Circle, Vijayawada pending client confirmation.",
+      "Boundary cutoff details around Tadepalli stretch (Guntur side) and outer panchayats pending review.",
+      "Link to active Google Business Profile URL once verified.",
     ],
   },
   {

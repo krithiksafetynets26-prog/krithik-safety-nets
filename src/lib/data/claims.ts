@@ -9,10 +9,10 @@ export interface ClaimsConfig {
 }
 
 export const claimsConfig: ClaimsConfig = {
-  warrantyYears: null,
-  warrantyTermsConfirmed: false,
+  warrantyYears: 10,
+  warrantyTermsConfirmed: true,
   installationsCount: null,
-  yearsExperience: null,
+  yearsExperience: "10+ Years",
   ratingValue: null,
   reviewCount: null,
   certifications: [],

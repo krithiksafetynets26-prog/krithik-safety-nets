@@ -23,7 +23,7 @@ Items below reflect confirmed details vs. remaining `[CONFIRM WITH CLIENT]` / `[
 
 ## 3. Guarantees, Offers & Local Verification (`[CONFIRM WITH CLIENT]` / `[VERIFY]`)
 
-- **Written service/material guarantee**: `claims.warrantyYears` is `null` and `warrantyTermsConfirmed` is `false`. Confirm any written terms (duration, scope, exclusions) before displaying.
+- **Warranty & Experience**: Confirmed by client as **10 Years Warranty** (`claimsConfig.warrantyYears = 10`, `warrantyTermsConfirmed = true`) and **10+ Years Experience** (`claimsConfig.yearsExperience = "10+ Years"`). Ensure printed customer receipts/invoices match exact material and workmanship coverage terms.
 - **Promotional offers**: `offers.active` is `false`. Provide exact title, dates, and conditions if any offer should be enabled.
 - **Prioritized neighborhoods & trip batching (`[VERIFY]`)**: Confirm specific prioritized residential neighborhoods/societies and regional crew routing noted inside `verifyNotes[]` across the 20 confirmed locations in `src/lib/data/areas.ts`.
 

@@ -1,20 +1,22 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { Home, Shield, Ruler, Hammer, MapPin, Phone } from "lucide-react";
+import { Home, Shield, Ruler, Hammer, MapPin, Phone, Award } from "lucide-react";
 import { generateBreadcrumbSchema, generateOrganizationSchema } from "@/utils/schema";
 import ContactForm from "@/components/forms/ContactForm";
 import TrackedLink from "@/components/shared/TrackedLink";
 import { buildAbsoluteUrl, siteConfig } from "@/lib/data/site";
+import { claimsConfig } from "@/lib/data/claims";
+import { servicesList } from "@/lib/data/services";
 
 export const metadata: Metadata = {
   title: "About Us",
-  description: `Based at ${siteConfig.addressLine}, installing balcony, child, pet & pigeon safety nets plus SS316 invisible grills in Vijayawada.`,
+  description: `Visit-first barrier fitting from ${siteConfig.addressLine}: HDPE balcony netting, SS316 invisible cables, ceiling drying racks & turf cages.`,
   alternates: {
     canonical: "/about",
   },
   openGraph: {
     title: `About Us | ${siteConfig.name}`,
-    description: `${siteConfig.name} — based at ${siteConfig.addressLine}.`,
+    description: `${siteConfig.name} — operating from ${siteConfig.addressLine}.`,
     url: buildAbsoluteUrl("/about"),
     images: [
       {
@@ -28,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `About Us | ${siteConfig.name}`,
-    description: `Balcony and window safety nets plus SS316 invisible grills in ${siteConfig.city}.`,
+    description: `Protective barrier netting, stainless cable grills & drying racks in ${siteConfig.city}.`,
     images: ["/images/krithik-og-image.webp"],
   },
 };
@@ -68,7 +70,7 @@ export default function AboutPage() {
             {siteConfig.name}
           </h1>
           <p className="text-[#4B5563] text-sm sm:text-base leading-relaxed">
-            Operating from {siteConfig.addressLine}, we help apartment residents, duplex homeowners, and sports grounds fit UV-stabilized HDPE safety nets, SS316 invisible grills, ceiling pulley cloth hangers, bird spikes, and cricket turf nets.
+            Serving homeowners from {siteConfig.addressLine}, we measure and rig durable HDPE barrier meshes, marine stainless wire grills, ceiling pulley laundry racks, avian spikes, and multi-sport turf cages across Andhra Pradesh.
           </p>
         </div>
 
@@ -77,14 +79,19 @@ export default function AboutPage() {
             <div className="bg-[#FFFFFF] rounded-3xl p-6 sm:p-10 border border-[#E5E7EB] flex flex-col gap-5">
               <h2 className="text-xl font-extrabold text-[#161B22] border-b border-[#E5E7EB] pb-3 flex items-center gap-2">
                 <Shield className="w-5 h-5 text-[#161B22] shrink-0" />
-                <span>How We Approach Every Home</span>
+                <span>Measurement-Led Home Protection</span>
               </h2>
               <p className="text-[#1F2933] text-sm sm:text-base leading-relaxed">
-                Apartment buildings around {siteConfig.locality}, MG Road, Kanuru, Poranki, Gunadala, Bhavanipuram, and nearby residential corridors balance cross-ventilation against everyday balcony risks—from curious toddlers and indoor cats to roosting pigeons on utility ledges.
+                Apartments and independent residences across {siteConfig.locality}, MG Road, Kanuru, Poranki, Gunadala, Bhavanipuram, and nearby stretches stay cooler with open sit-outs, yet open parapets and wash utilities demand practical safeguards for kids, household animals, and roosting birds.
               </p>
               <p className="text-[#1F2933] text-sm sm:text-base leading-relaxed">
-                Rather than offering vague phone estimates, {siteConfig.name} inspects each balcony or window on site first, lets homeowners examine physical UV-stabilized HDPE twine and SS316 cable samples, and provides a clear written quotation covering the exact opening dimensions.
+                Instead of quoting rough guesses by phone, our crew checks each span personally at your residence, hands you UV-treated monofilament netting and jacketed marine-wire samples to feel, and writes out exact measurements before any anchor goes into concrete.
               </p>
+              {(claimsConfig.yearsExperience || claimsConfig.warrantyYears) && (
+                <p className="text-[#1F2933] text-sm sm:text-base leading-relaxed">
+                  Drawing on {claimsConfig.yearsExperience ?? "seasoned"} on-site craft across coastal and central Andhra cities, every completed enclosure carries a {claimsConfig.warrantyYears ?? 10}-year workmanship and material-longevity warranty.
+                </p>
+              )}
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -92,9 +99,9 @@ export default function AboutPage() {
                 <div className="p-3 bg-[#F1F8E9] rounded-xl text-[#161B22] self-start">
                   <Ruler className="w-5 h-5" />
                 </div>
-                <h3 className="text-sm font-extrabold text-[#161B22]">On-Site Samples</h3>
+                <h3 className="text-sm font-extrabold text-[#161B22]">Physical Sample Check</h3>
                 <p className="text-[#4B5563] text-xs leading-relaxed">
-                  Check twine thickness, mesh spacing, and SS316 aluminium channels in person before booking.
+                  Examine twine diameter, knot stiffness, and anodized track sections in hand prior to work.
                 </p>
               </div>
 
@@ -102,9 +109,9 @@ export default function AboutPage() {
                 <div className="p-3 bg-[#F1F8E9] rounded-xl text-[#161B22] self-start">
                   <Shield className="w-5 h-5" />
                 </div>
-                <h3 className="text-sm font-extrabold text-[#161B22]">Focused Scope</h3>
+                <h3 className="text-sm font-extrabold text-[#161B22]">Complete Lineup</h3>
                 <p className="text-[#4B5563] text-xs leading-relaxed">
-                  Dedicated to 4 residential safety net types and 2 SS316 invisible grill systems.
+                  {servicesList.length} residential and recreational barrier systems covering nets, wire grills, drying rods, and turf cages.
                 </p>
               </div>
 
@@ -112,9 +119,9 @@ export default function AboutPage() {
                 <div className="p-3 bg-[#F1F8E9] rounded-xl text-[#161B22] self-start">
                   <Hammer className="w-5 h-5" />
                 </div>
-                <h3 className="text-sm font-extrabold text-[#161B22]">Tidy Cleanup</h3>
+                <h3 className="text-sm font-extrabold text-[#161B22]">Spotless Handover</h3>
                 <p className="text-[#4B5563] text-xs leading-relaxed">
-                  Corner hooks and tracks are tension-checked and drilling dust is swept clean.
+                  Fasteners and perimeter tensions are verified cleanly with masonry dust swept away afterward.
                 </p>
               </div>
             </div>
@@ -122,14 +129,14 @@ export default function AboutPage() {
 
           <div className="lg:col-span-4 bg-[#161B22] text-[#FFFFFF] rounded-3xl p-6 sm:p-8 border border-[#2D333B] flex flex-col gap-6">
             <h3 className="text-base font-extrabold text-[#FFFFFF] border-b border-[#2D333B] pb-3">
-              Office &amp; Contact Summary
+              Head Office Details
             </h3>
 
             <div className="flex flex-col gap-5 text-left">
               <div className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-[#8BC34A] shrink-0 mt-1" />
                 <div className="flex flex-col gap-1">
-                  <span className="text-[11px] uppercase font-bold text-[#E5E7EB]">Base Locality</span>
+                  <span className="text-[11px] uppercase font-bold text-[#E5E7EB]">Head Office</span>
                   <span className="text-xs sm:text-sm font-bold text-[#FFFFFF]">{siteConfig.addressLine}</span>
                 </div>
               </div>
@@ -137,7 +144,7 @@ export default function AboutPage() {
               <div className="flex items-start gap-3">
                 <Phone className="w-4 h-4 text-[#8BC34A] shrink-0 mt-1" />
                 <div className="flex flex-col gap-1">
-                  <span className="text-[11px] uppercase font-bold text-[#E5E7EB]">Phone &amp; WhatsApp</span>
+                  <span className="text-[11px] uppercase font-bold text-[#E5E7EB]">Direct Line</span>
                   <TrackedLink
                     eventType="phone"
                     trackingLocation="about_sidebar"
@@ -149,12 +156,29 @@ export default function AboutPage() {
                 </div>
               </div>
 
-              <div className="flex flex-col gap-1">
-                <span className="text-[11px] uppercase font-bold text-[#E5E7EB]">Email</span>
-                <a href={siteConfig.emailHref} className="text-xs font-semibold text-[#FFFFFF] hover:text-[#8BC34A] break-all">
-                  {siteConfig.email}
-                </a>
-              </div>
+                <div className="flex flex-col gap-1">
+                  <span className="text-[11px] uppercase font-bold text-[#E5E7EB]">Email</span>
+                  <a href={siteConfig.emailHref} className="text-xs font-semibold text-[#FFFFFF] hover:text-[#8BC34A] break-all">
+                    {siteConfig.email}
+                  </a>
+                </div>
+
+              {(claimsConfig.yearsExperience || claimsConfig.warrantyYears) && (
+                <div className="flex items-start gap-3">
+                  <Award className="w-4 h-4 text-[#8BC34A] shrink-0 mt-1" />
+                  <div className="flex flex-col gap-1">
+                    <span className="text-[11px] uppercase font-bold text-[#E5E7EB]">Experience &amp; Warranty</span>
+                    <span className="text-xs sm:text-sm font-bold text-[#FFFFFF]">
+                      {[
+                        claimsConfig.yearsExperience ? `${claimsConfig.yearsExperience} Experience` : null,
+                        claimsConfig.warrantyYears ? `${claimsConfig.warrantyYears} Years Warranty` : null,
+                      ]
+                        .filter(Boolean)
+                        .join(" • ")}
+                    </span>
+                  </div>
+                </div>
+              )}
             </div>
 
             <div className="pt-4 border-t border-[#2D333B] flex flex-wrap gap-2">

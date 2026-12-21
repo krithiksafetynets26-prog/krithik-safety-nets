@@ -1,5 +1,6 @@
-import { MapPin, Clock, Phone, Shield, Eye, Ruler } from "lucide-react";
+import { MapPin, Clock, Phone, Shield, Eye, Ruler, Award } from "lucide-react";
 import { siteConfig } from "@/lib/data/site";
+import { claimsConfig } from "@/lib/data/claims";
 
 const tickerEntries = [
   {
@@ -12,6 +13,24 @@ const tickerEntries = [
     label: siteConfig.hours || "Open 24 Hours",
     pill: "Scheduling",
   },
+  ...(claimsConfig.yearsExperience
+    ? [
+        {
+          icon: Award,
+          label: `${claimsConfig.yearsExperience} Experience`,
+          pill: "Field Crew",
+        },
+      ]
+    : []),
+  ...(claimsConfig.warrantyYears
+    ? [
+        {
+          icon: Shield,
+          label: `${claimsConfig.warrantyYears} Years Warranty`,
+          pill: "Assured",
+        },
+      ]
+    : []),
   {
     icon: Phone,
     label: siteConfig.phoneDisplay,

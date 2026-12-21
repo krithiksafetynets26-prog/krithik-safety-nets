@@ -5,6 +5,7 @@ import { LazyMotion, m } from "framer-motion";
 const loadFeatures = () => import("@/lib/motionFeatures").then((mod) => mod.default);
 import { Ruler, Eye, Wrench, PhoneCall, Sun, Layers } from "lucide-react";
 import { siteConfig } from "@/lib/data/site";
+import { claimsConfig } from "@/lib/data/claims";
 
 const benefitCards = [
   {
@@ -82,10 +83,14 @@ export default function WhyChooseUs() {
 
               <div className="absolute top-4 right-2 sm:right-4 bg-[#161B22] text-[#FFFFFF] px-5 py-3.5 rounded-2xl shadow-xl border border-[#2D333B]">
                 <span className="block text-[11px] font-extrabold uppercase tracking-wider text-[#8BC34A]">
-                  {siteConfig.hours || "Open 24 Hours"}
+                  {claimsConfig.yearsExperience
+                    ? `${claimsConfig.yearsExperience} Experience`
+                    : siteConfig.hours || "Open 24 Hours"}
                 </span>
                 <span className="text-sm font-extrabold text-[#FFFFFF]">
-                  {siteConfig.locality}, {siteConfig.city} Base
+                  {claimsConfig.warrantyYears
+                    ? `${claimsConfig.warrantyYears} Years Warranty`
+                    : `${siteConfig.locality}, ${siteConfig.city} Base`}
                 </span>
               </div>
             </m.div>
@@ -102,6 +107,20 @@ export default function WhyChooseUs() {
                 <p className="text-sm sm:text-base text-[#4B5563]">
                   Practical balcony and window enclosures tailored around residential apartment rules across {siteConfig.state}.
                 </p>
+                {(claimsConfig.yearsExperience || claimsConfig.warrantyYears) && (
+                  <div className="flex flex-wrap gap-2.5 pt-1">
+                    {claimsConfig.yearsExperience && (
+                      <span className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#161B22] text-[#8BC34A] text-xs font-extrabold tracking-wide">
+                        {claimsConfig.yearsExperience} Field Experience
+                      </span>
+                    )}
+                    {claimsConfig.warrantyYears && (
+                      <span className="inline-flex items-center px-3.5 py-1.5 rounded-full bg-[#8BC34A] text-[#161B22] text-xs font-extrabold tracking-wide">
+                        {claimsConfig.warrantyYears} Years Warranty Support
+                      </span>
+                    )}
+                  </div>
+                )}
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
