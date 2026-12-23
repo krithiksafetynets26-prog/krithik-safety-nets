@@ -6,16 +6,17 @@ All third-party measurement tags are gated behind environment variables so local
 
 | Variable | Purpose | Behavior when unset |
 | :--- | :--- | :--- |
-| `NEXT_PUBLIC_SITE_URL` | Canonical apex origin (`https://krithiksafetynets.in`) | Empty string fallback in `src/lib/data/site.ts` |
-| `NEXT_PUBLIC_GA4_ID` | Google Analytics 4 measurement ID (`G-...`) | `gtag.js` script omitted unless `NEXT_PUBLIC_ADS_ID` is set |
-| `NEXT_PUBLIC_ADS_ID` | Google Ads conversion tag (`AW-...`) | Google Ads config omitted |
-| `NEXT_PUBLIC_GSC_VERIFICATION` | Google Search Console HTML `<meta>` token | Verification `<meta>` tag omitted |
+| `NEXT_PUBLIC_SITE_URL` | Canonical apex origin (`https://krithiksafetynets.in`) | Falls back to `https://krithiksafetynets.in` in `src/lib/data/site.ts` |
+| `NEXT_PUBLIC_GTM_ID` | Google Tag / GTM container ID (`GTM-K3D3HRZG`) | Defaults to `GTM-K3D3HRZG` in `src/app/layout.tsx` |
+| `NEXT_PUBLIC_GA4_ID` | Google Analytics 4 measurement ID (`G-...`) | Optional extra `gtag('config', ...)` |
+| `NEXT_PUBLIC_ADS_ID` | Google Ads conversion tag (`AW-...`) | Optional extra `gtag('config', ...)` |
+| `NEXT_PUBLIC_GSC_VERIFICATION` | Google Search Console HTML `<meta>` token | Defaults to `lRiYboKmzentXgCtDOfEubJRZAe61WLdZLtu0KU4f8A` |
 
-No Google Analytics, Google Ads, or Search Console token is hardcoded in source files (`src/app/layout.tsx`, `src/utils/analytics.ts`).
+All measurement IDs support environment-variable overrides (`src/app/layout.tsx`, `src/utils/analytics.ts`), with Krithik's active `GTM-K3D3HRZG` tag and Search Console verification token set as defaults for Vercel deployments.
 
 ## 2. Tracked Events (`src/utils/analytics.ts`)
 
-Events push to `window.dataLayer` and fire `window.gtag('event', ...)` only when `window.gtag` is loaded (i.e., `NEXT_PUBLIC_GA4_ID` or `NEXT_PUBLIC_ADS_ID` is configured):
+Events push to `window.dataLayer` and fire `window.gtag('event', ...)` when `window.gtag` is loaded (`NEXT_PUBLIC_GTM_ID` / `GTM-K3D3HRZG`, `NEXT_PUBLIC_GA4_ID`, or `NEXT_PUBLIC_ADS_ID`):
 
 1. `phone_click`
    - **Parameters**: `event_category: "engagement"`, `event_label: <location>`, `phone_number: "+91 81435 03715"`, plus stored UTM/`gclid` attribution parameters.

@@ -25,10 +25,16 @@ const bodyFont = Source_Sans_3({
 
 const GA4_ID = process.env.NEXT_PUBLIC_GA4_ID || "";
 const ADS_ID = process.env.NEXT_PUBLIC_ADS_ID || "";
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-K3D3HRZG";
 const GSC_VERIFICATION =
   process.env.NEXT_PUBLIC_GSC_VERIFICATION ||
   "lRiYboKmzentXgCtDOfEubJRZAe61WLdZLtu0KU4f8A";
 const PRIMARY_TAG_ID = ADS_ID || GA4_ID;
+const TAG_SCRIPT_SRC = GTM_ID
+  ? `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`
+  : PRIMARY_TAG_ID
+    ? `https://www.googletagmanager.com/gtag/js?id=${PRIMARY_TAG_ID}`
+    : "";
 
 export const metadata: Metadata = {
   title: {
@@ -115,11 +121,12 @@ export default function RootLayout({
       <body
         className={`${headingFont.variable} ${bodyFont.variable} antialiased bg-[#FFFFFF] text-[#1F2933] flex flex-col min-h-screen selection:bg-[#8BC34A] selection:text-[#161B22]`}
       >
-        {PRIMARY_TAG_ID && (
+        {TAG_SCRIPT_SRC && (
           <>
             <Script
+              id="google-tag-loader"
               strategy="afterInteractive"
-              src={`https://www.googletagmanager.com/gtag/js?id=${PRIMARY_TAG_ID}`}
+              src={TAG_SCRIPT_SRC}
             />
             <Script
               id="google-tags"

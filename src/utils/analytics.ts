@@ -25,8 +25,9 @@ function sendAnalyticsEvent(eventName: string, params: Record<string, string>) {
   const win = window as any;
   const ga4Id = process.env.NEXT_PUBLIC_GA4_ID || "";
   const adsId = process.env.NEXT_PUBLIC_ADS_ID || "";
+  const gtmId = process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-K3D3HRZG";
 
-  if ((ga4Id || adsId) && typeof win.gtag === "function") {
+  if ((gtmId || ga4Id || adsId) && typeof win.gtag === "function") {
     win.gtag("event", eventName, params);
   }
 
