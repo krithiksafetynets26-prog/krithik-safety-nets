@@ -20,10 +20,10 @@ Events push to `window.dataLayer` and fire `window.gtag('event', ...)` when `win
 
 1. `phone_click`
    - **Parameters**: `event_category: "engagement"`, `event_label: <location>`, `phone_number: "+91 81435 03715"`, plus stored UTM/`gclid` attribution parameters.
-   - **Triggers**: Header top bar, desktop & mobile navbar CTAs, mobile sticky bottom bar (`mobile_sticky_bar`), desktop floating CTA, homepage/service/area hero buttons, footer link, and form error fallback buttons.
+   - **Triggers**: Header top bar, desktop & mobile navbar CTAs, floating CTA buttons (`floating_cta`), homepage/service/area hero buttons, footer link, and form error fallback buttons.
 2. `whatsapp_click`
    - **Parameters**: `event_category: "engagement"`, `event_label: <location>`, plus stored attribution parameters.
-   - **Triggers**: Mobile & desktop navbar WhatsApp buttons, mobile sticky bar, floating CTA, hero WhatsApp buttons, form success/fallback WhatsApp links.
+   - **Triggers**: Mobile & desktop navbar WhatsApp buttons, floating CTA buttons (`floating_cta`), hero WhatsApp buttons, form success/fallback WhatsApp links.
 3. `form_submit`
    - **Parameters**: `event_category: "lead"`, `event_label: "<service> | <area>"`, `service_name`, `area_name`, plus stored attribution parameters.
    - **Trigger Rule**: Fired **ONLY** when `POST /api/lead` returns HTTP `200 OK`. Never fires on validation errors (`400`), rate limiting (`429`), or missing provider errors (`503`).

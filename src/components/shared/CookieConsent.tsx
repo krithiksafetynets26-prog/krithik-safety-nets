@@ -34,7 +34,7 @@ export default function CookieConsent() {
 
   return (
     <div
-      className="fixed bottom-16 md:bottom-4 left-4 right-4 md:left-6 md:right-auto md:max-w-md z-50 bg-[#161B22] text-[#E5E7EB] p-5 rounded-2xl shadow-2xl border border-[#2D333B]"
+      className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] md:bottom-4 left-4 right-4 md:left-6 md:right-auto md:max-w-md z-50 bg-[#161B22] text-[#E5E7EB] p-5 rounded-2xl shadow-2xl border border-[#2D333B]"
       role="region"
       aria-label="Cookie consent banner"
     >

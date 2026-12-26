@@ -106,7 +106,7 @@ export default function HeroCarousel() {
   }, []);
 
   useEffect(() => {
-    const t = setTimeout(() => setSlidesReady(true), 7500);
+    const t = setTimeout(() => setSlidesReady(true), 2500);
     return () => clearTimeout(t);
   }, []);
 
@@ -129,7 +129,7 @@ export default function HeroCarousel() {
 
   useEffect(() => {
     if (isPaused) return;
-    const timer = setInterval(nextSlide, 8500);
+    const timer = setInterval(nextSlide, 4000);
     return () => clearInterval(timer);
   }, [isPaused, nextSlide]);
 
@@ -170,6 +170,7 @@ export default function HeroCarousel() {
       }}
       onTouchMove={handleTouchMove}
       onTouchEnd={handleTouchEnd}
+      onTouchCancel={handleTouchEnd}
     >
       {/* Clean un-cropped 3:2 visual stage on mobile; full-bleed background on desktop */}
       <div className="relative w-full aspect-[3/2] md:aspect-auto md:absolute md:inset-0 md:h-full overflow-hidden shrink-0">

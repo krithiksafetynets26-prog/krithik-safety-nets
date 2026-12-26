@@ -5,7 +5,6 @@ import Navbar from "@/components/navigation/Navbar";
 import Footer from "@/components/navigation/Footer";
 import FloatingCTA from "@/components/shared/FloatingCTA";
 import CookieConsent from "@/components/shared/CookieConsent";
-import MobileStickyBar from "@/components/shared/MobileStickyBar";
 import AttributionTracker from "@/components/shared/AttributionTracker";
 import { generateLocalBusinessSchema } from "@/utils/schema";
 import { SITE_URL, siteConfig } from "@/lib/data/site";
@@ -154,7 +153,6 @@ export default function RootLayout({
         <main className="flex-grow pt-[92px] sm:pt-[100px]">{children}</main>
         <Footer />
         <FloatingCTA />
-        <MobileStickyBar />
         <CookieConsent />
       </body>
     </html>
