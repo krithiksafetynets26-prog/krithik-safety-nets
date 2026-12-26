@@ -65,7 +65,7 @@ export default function WhyChooseUs() {
                   alt="Real multi-storey apartment balcony protected with tensioned SS316 invisible grill wires"
                   width={1200}
                   height={800}
-                  sizes="(max-width: 1024px) 200px, 45vw"
+                  sizes="(max-width: 1024px) 90vw, 45vw"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -76,7 +76,7 @@ export default function WhyChooseUs() {
                   alt="Real ceiling-mounted stainless steel pulley cloth hanger fitted neatly over a balcony"
                   width={1200}
                   height={800}
-                  sizes="(max-width: 1024px) 160px, 25vw"
+                  sizes="(max-width: 1024px) 56vw, 25vw"
                   className="w-full h-full object-cover"
                 />
               </div>

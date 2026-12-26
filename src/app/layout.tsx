@@ -125,12 +125,12 @@ export default function RootLayout({
           <>
             <Script
               id="google-tag-loader"
-              strategy="afterInteractive"
+              strategy="beforeInteractive"
               src={TAG_SCRIPT_SRC}
             />
             <Script
               id="google-tags"
-              strategy="afterInteractive"
+              strategy="beforeInteractive"
               dangerouslySetInnerHTML={{
                 __html: `
                   window.dataLayer = window.dataLayer || [];

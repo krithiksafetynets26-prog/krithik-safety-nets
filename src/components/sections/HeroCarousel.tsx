@@ -157,7 +157,7 @@ export default function HeroCarousel() {
 
   return (
     <section
-      className="relative w-full min-h-[540px] sm:min-h-[600px] lg:min-h-[640px] overflow-hidden bg-[#161B22] flex items-center"
+      className="relative w-full md:min-h-[600px] lg:min-h-[640px] overflow-hidden bg-[#161B22] flex flex-col md:flex-row md:items-center"
       aria-label="Featured Balcony Safety Nets and Invisible Grills"
       onMouseEnter={() => {
         setSlidesReady(true);
@@ -171,40 +171,62 @@ export default function HeroCarousel() {
       onTouchMove={handleTouchMove}
       onTouchEnd={handleTouchEnd}
     >
-      {/* Horizontal sliding strip */}
-      <div
-        className="absolute inset-0 flex h-full w-full"
-        style={{
-          transform: `translate3d(-${sliderIdx * 100}%, 0, 0)`,
-          transition: isTransitioning
-            ? "transform 700ms cubic-bezier(0.25, 1, 0.5, 1)"
-            : "none",
-        }}
-      >
-        {extendedSlides.map((slide, idx) => (
-          <div key={`${slide.id}-${idx}`} className="relative h-full w-full shrink-0">
-            {(idx === 1 || slidesReady) && (
-              <Image
-                src={slide.image}
-                alt={slide.alt}
-                fill
-                quality={60}
-                preload={idx === 1}
-                fetchPriority={idx === 1 ? "high" : "auto"}
-                loading={idx === 1 ? "eager" : "lazy"}
-                sizes="(max-width: 768px) 180px, 1200px"
-                className="object-cover"
+      {/* Clean un-cropped 3:2 visual stage on mobile; full-bleed background on desktop */}
+      <div className="relative w-full aspect-[3/2] md:aspect-auto md:absolute md:inset-0 md:h-full overflow-hidden shrink-0">
+        {/* Horizontal sliding strip */}
+        <div
+          className="flex h-full w-full"
+          style={{
+            transform: `translate3d(-${sliderIdx * 100}%, 0, 0)`,
+            transition: isTransitioning
+              ? "transform 700ms cubic-bezier(0.25, 1, 0.5, 1)"
+              : "none",
+          }}
+        >
+          {extendedSlides.map((slide, idx) => (
+            <div key={`${slide.id}-${idx}`} className="relative h-full w-full shrink-0">
+              {(idx === 1 || slidesReady) && (
+                <Image
+                  src={slide.image}
+                  alt={slide.alt}
+                  fill
+                  quality={85}
+                  preload={idx === 1}
+                  fetchPriority={idx === 1 ? "high" : "auto"}
+                  loading={idx === 1 ? "eager" : "lazy"}
+                  sizes="(max-width: 767px) 100vw, 1200px"
+                  className="object-cover object-center"
+                />
+              )}
+              <div
+                className="hidden md:block absolute inset-0 bg-gradient-to-r from-[#161B22]/75 via-[#161B22]/35 to-transparent"
+                aria-hidden="true"
               />
-            )}
-            <div
-              className="absolute inset-0 bg-gradient-to-r from-[#161B22]/75 via-[#161B22]/35 to-transparent"
-              aria-hidden="true"
-            />
-          </div>
-        ))}
+            </div>
+          ))}
+        </div>
+
+        {/* Mobile navigation arrows positioned cleanly on the photo frame */}
+        <button
+          type="button"
+          onClick={prevSlide}
+          aria-label="Show previous slide"
+          className="flex md:hidden absolute left-3 top-1/2 -translate-y-1/2 z-20 p-2 rounded-full bg-[#161B22]/75 active:bg-[#8BC34A] text-[#FFFFFF] active:text-[#161B22] border border-[#FFFFFF]/25 transition-colors cursor-pointer"
+        >
+          <ChevronLeft className="w-4 h-4" />
+        </button>
+
+        <button
+          type="button"
+          onClick={nextSlide}
+          aria-label="Show next slide"
+          className="flex md:hidden absolute right-3 top-1/2 -translate-y-1/2 z-20 p-2 rounded-full bg-[#161B22]/75 active:bg-[#8BC34A] text-[#FFFFFF] active:text-[#161B22] border border-[#FFFFFF]/25 transition-colors cursor-pointer"
+        >
+          <ChevronRight className="w-4 h-4" />
+        </button>
       </div>
 
-      {/* Left & right navigation arrows */}
+      {/* Desktop left & right navigation arrows */}
       <button
         type="button"
         onClick={prevSlide}
@@ -224,7 +246,7 @@ export default function HeroCarousel() {
       </button>
 
       {/* Foreground content */}
-      <div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-14 py-14 sm:py-16">
+      <div className="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-14 pt-6 pb-14 md:py-16">
         <div
           key={currentSlide.id}
           className="max-w-3xl flex flex-col gap-5 transition-opacity duration-300"

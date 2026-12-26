@@ -53,7 +53,7 @@ export default function ServiceCategories() {
                       alt={cat.alt}
                       width={1200}
                       height={800}
-                      sizes="(max-width: 640px) 180px, (max-width: 1024px) 50vw, 25vw"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <span className="absolute bottom-3 left-3 px-3 py-1 rounded-full bg-[#8BC34A] text-[#161B22] text-xs font-extrabold shadow">

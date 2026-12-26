@@ -102,7 +102,7 @@ export default function FeaturedServices() {
                         alt={service.alt}
                         width={1200}
                         height={800}
-                        sizes="(max-width: 640px) 200px, (max-width: 1024px) 50vw, 33vw"
+                        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                       />
                       <span className="absolute bottom-3 right-3 p-2 rounded-full bg-[#161B22]/80 text-[#FFFFFF] opacity-0 group-hover:opacity-100 transition-opacity">

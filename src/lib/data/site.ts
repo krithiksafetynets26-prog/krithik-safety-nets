@@ -42,3 +42,4 @@ export function getWhatsAppUrl(customMessage?: string): string {
   const text = encodeURIComponent(customMessage || siteConfig.whatsappMessage);
   return `${siteConfig.whatsappHref}?text=${text}`;
 }
+

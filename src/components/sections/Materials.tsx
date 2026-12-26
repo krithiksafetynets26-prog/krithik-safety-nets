@@ -72,7 +72,7 @@ export default function Materials() {
                     alt={item.alt}
                     width={1200}
                     height={800}
-                    sizes="(max-width: 768px) 200px, 33vw"
+                    sizes="(max-width: 768px) 100vw, 33vw"
                     className="w-full h-full object-cover"
                   />
                 </div>
